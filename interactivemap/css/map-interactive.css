@@ -5,7 +5,8 @@
    ========================================================================== */
 
 /* ---- Page overrides: full-bleed map, no max-width on main ---- */
-main.map-page { max-width: none; padding: 0; gap: 0; }
+/* With overflow: clip, this fixes an animation bug in Firefox when the current location sidebar slides in */
+main.map-page { max-width: none; padding: 0; gap: 0; position: relative; overflow: clip; } 
 
 /* Disable double-tap zoom on iOS Safari.
    user-scalable=no in the viewport meta is ignored by iOS 10+ for accessibility reasons.
@@ -257,7 +258,7 @@ html { touch-action: manipulation; }
 }
 
 .map-viewport {
-  position: sticky;
+  position: relative;
   top: 0;
   flex: 1 1 0;
   min-width: 0;
@@ -377,7 +378,7 @@ html { touch-action: manipulation; }
 
 /* ---- Detail drawer (right on desktop, bottom sheet on mobile) ---- */
 #map-drawer {
-  /*position: fixed;*/
+  position:absolute;
   /*z-index: 400;*/
   background: var(--card);
   border: 2px solid var(--gold);
@@ -387,22 +388,39 @@ html { touch-action: manipulation; }
   display: flex;
   /* Only animate transform (open/close slide). Height/width are set directly
      during drag — no transition there or the drawer lags behind the finger. */
-  transition: transform .25s ease;
+  transition: transform .25s ease;  /*Animation Bug:  in Firefox the drawer arrives with unnecessary scaling of the right side of the page, but works perfectly in iOS */
+
 }
 /* Desktop: right-side panel — flex row: handle on left, scroll content on right */
 @media (min-width: 900px) {
   #map-drawer {
-    position: fixed;
-    top: var(--mobile-header-height, 117px); right: 0; bottom: 0;
+    /*top: var(--mobile-header-height, 117px); right: 0; bottom: 0; */
     /*height: 100vh;      /* fallback for browsers without dvh */
     /*height: 100dvh;     /* shrinks when mobile address bar is visible */
     width: 360px;
     flex-direction: row;
-    transform: translateX(100%);
+    transform: translateX(100%); /* Bugged: Animation causes unnecessary scaling of the right side of the window, disabled for now. */
     border-right: none;
     /*min-height: calc(100vh - var(--picker-top, 0px));*/
+
+    /* Anchor to address bar (and bottom) */
+    top: 0;
+    bottom: 0;
+    right:0;
+
+    /*transition: opacity .25s ease; /* Alternate animation */
+    /*opacity: 0;    */
   }
-  #map-drawer.open { transform: translateX(0); /*position: relative;*/ }
+  #map-drawer.open { 
+    
+    transform: translateX(0);
+
+    /* Controls the maximum width for the drawer when open, JS might compute a value higher than this, but this will clamp it */
+    max-width: 60%;
+    min-height: 100%; /*BUG: Workaround for overriding the height stored in the inline CSS, as that height should be getting unset when switching from mobile and non-mobile views */
+    opacity: 1;
+
+   }
   /* Grip state: collapse height to header strip, anchored at bottom */
   #map-drawer.grip {
     transform: translateX(0);
@@ -410,6 +428,10 @@ html { touch-action: manipulation; }
     height: 64px;
     min-height: revert;
     opacity: 70%;
+    max-width: fit-content;
+    min-width: 200px; /* This should just show the icon and the control buttons */
+    position: absolute;
+
   }
   #map-drawer.grip .drawer-scroll { overflow: hidden; /*min-width: revert; */ }
 }
@@ -424,8 +446,18 @@ html { touch-action: manipulation; }
     border-bottom: none;
     will-change: transform;
     min-width: 100%;
+    max-width: 100%;
   }
-  #map-drawer.open { transform: translateY(0); }
+  #map-drawer.open {
+    position: fixed; 
+    transform: translateY(0); 
+  
+      /* Controls the maximum height for the drawer when open, JS might compute a value higher than this, but this will clamp it */
+    max-height: 60%;
+
+    min-width: 100%; /*BUG: Workaround for overriding the width stored in the inline CSS, as that height should be getting unset when switching from mobile and non-mobile views */
+    /* min-width is already set in map-drawer above */
+  }
   /* Grip state: shrink height to header strip, stay at bottom */
   #map-drawer.grip {
     transform: translateY(0);
@@ -999,7 +1031,7 @@ body.lightbox-open { overflow: hidden; }
   position: fixed;
   z-index: 400;
   top: 0;
-  top: env(safe-area-inset-top, 0px); /* clear iOS notch / address-bar safe area */
+  /*top: env(safe-area-inset-top, 0px); /* clear iOS notch / address-bar safe area */
   right: 0; bottom: 0;
   width: min(340px, 90vw);
   height: 100vh;      /* fallback for browsers without dvh */
@@ -1182,6 +1214,25 @@ body.lightbox-open { overflow: hidden; }
 /* Neighbor tab: smaller icon, no extra margin (gap on .neighbor-tab handles spacing) */
 .neighbor-tab .loc-type-icon { font-size: 14px; margin-right: 0; color: inherit; }
 
+/* When the location icon is missing, renders a compass rose direction (N, SE, ENE) in it's place. */
+.loc-type-icon.loc-type-icon--text {
+  font-weight: 600;
+  background-color: #8a6820;
+  color: var(--cream);
+  border-radius: 50%;
+  padding: 3px 6px;
+  justify-content: start;
+  display: inline-flex;
+  font-family:'Courier New', Courier, monospace !important;
+}
+
+.loc-type-icon.loc-type-icon--tooltip-text {
+  font-weight: 600;
+  font-size: 20px;
+  display: inline-flex;
+  justify-content: start;
+  font-family: 'EB Garamond', Georgia, serif !important;
+}
 
 /* ---- PC reference inline links ---- */
 .pc-ref {

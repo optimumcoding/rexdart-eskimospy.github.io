@@ -667,6 +667,7 @@
     }
   }
 
+  /* Sidebar dragging math */
   function onResizeDragMove(e) {
     if (!dragActive) return;
     const MIN_H = 100, MAX_H = window.innerHeight - 80;
@@ -817,6 +818,7 @@
 
   function showTooltip(text, x, y, leftOf) {
     tooltip.innerHTML = text;
+    console.log(text);
     tooltip.style.display = 'block';
     tooltip.style.top  = (y - 28) + 'px';
     if (leftOf) {
@@ -1071,11 +1073,35 @@
       }
     });
     d.classList.add('open');
+    /*
     const r = triggerEl.getBoundingClientRect();
     const dW = d.offsetWidth || 200;
+    const dH = d.offsetHeight || 100;
     let left = Math.max(4, Math.min(r.left, window.innerWidth - dW - 4));
     d.style.top  = r.bottom + 'px';
     d.style.left = left + 'px';
+    */
+    
+
+    // Position using same logic as positionPopover
+    /* This is a copy of the positionPopover code but realigned for use with the dropdown */
+    
+    const anchorRect = triggerEl.getBoundingClientRect();
+    const dW = d.offsetWidth  || 200;
+    const dH = d.offsetHeight || 100;
+    const vw   = window.innerWidth; //or Viewport?
+    const vh   = window.innerHeight; //or Viewport?
+    let top  = anchorRect.top - dH - 8;
+    if (top < 4 || top > vh) //Show the dropdown above the anchor point instead of below
+    {
+      top = anchorRect.bottom + 8;
+    } 
+    let left = anchorRect.left;
+    left = Math.max(4, Math.min(left, vw - dW - 4));
+    top  = Math.max(4, Math.min(top,  vh - dH - 4));
+    d.style.top  = top  + 'px';
+    d.style.left = left + 'px';
+    
   }
 
   // Helper: find a location by id and open its drawer + scroll to it.
@@ -1116,7 +1142,14 @@
     if (!tab) return;
     const text = tab.dataset.label || tab.dataset.dirLabel || '';
     if (!text) return;
-    const icon = tab.dataset.type ? typeIcon(tab.dataset.type) : '';
+    let icon = tab.dataset.type ? typeIcon(tab.dataset.type) : '';
+    if (!icon || icon == "" || icon.includes('loc-type-icon--empty')) 
+    {
+      icon = '<span class="loc-type-icon loc-type-icon--tooltip-text">' +
+      (tab.dataset.dir ? tab.dataset.dir.toUpperCase() : "") +  
+      '</span>';
+    }
+
     // getBoundingClientRect gives viewport-relative coords — same space showTooltip uses
     const r = tab.getBoundingClientRect();
     showTooltip(icon + esc(text), r.left + r.width / 2, r.top + r.height / 2, false);
@@ -1875,6 +1908,8 @@
     const marginL = parseInt(marginEl.style.marginLeft,  10) || 0;
     const marginT = parseInt(marginEl.style.marginTop,   10) || 0;
     // Map pixel under focal = (scroll + focal - margin) / scale
+
+    //These two lines appears to be performing the clamping.  If the scrollLeft or scrollTop is a non-zero value, this allows for scaling more freely except when already zoomed out
     const mapX = (viewport.scrollLeft + focalX - marginL) / scale;
     const mapY = (viewport.scrollTop  + focalY - marginT) / scale;
     scale = Math.min(MAX_SCALE, Math.max(MIN_SCALE, newScale));
@@ -2080,14 +2115,14 @@
           viewport.scrollLeft = panStartScrollLeft - dx;
         } else {
           let ml = panStartMarginL + dx;
-          ml = Math.max(0, Math.min(vw - scaledW, ml));
+          //ml = Math.max(0, Math.min(vw - scaledW, ml));
           marginEl.style.marginLeft = ml + 'px';
         }
         if (scaledH >= vh) {
           viewport.scrollTop = panStartScrollTop - dy;
         } else {
           let mt = panStartMarginT + dy;
-          mt = Math.max(0, Math.min(vh - scaledH, mt));
+         //mt = Math.max(0, Math.min(vh - scaledH, mt));
           marginEl.style.marginTop = mt + 'px';
         }
       }
@@ -2156,14 +2191,14 @@
         viewport.scrollLeft = startScrollLeft - dx;
       } else {
         let ml = startMarginL + dx;
-        ml = Math.max(0, Math.min(vw - scaledW, ml));
+        //ml = Math.max(0, Math.min(vw - scaledW, ml));
         marginEl.style.marginLeft = ml + 'px';
       }
       if (scaledH >= vh) {
         viewport.scrollTop = startScrollTop - dy;
       } else {
         let mt = startMarginT + dy;
-        mt = Math.max(0, Math.min(vh - scaledH, mt));
+        //mt = Math.max(0, Math.min(vh - scaledH, mt));
         marginEl.style.marginTop = mt + 'px';
       }
     });
@@ -2398,11 +2433,27 @@
         } else if (tab.dataset.type) {
           type = tab.dataset.type;
         }
-        if (!type) return;
+        if (!type) { //Determine direction
+
+          if (!tab.dataset.dir || !typeof(tab.dataset.dir).match("string")) return;  //If no direction defined, return
+
+          type = tab.dataset.dir;
+
+          if (!type) return;  //If no direction defined, then return
+
+          type = type.toUpperCase();
+        }
         // Write resolved type back so popover/tooltip can read tab.dataset.type
         tab.dataset.type = type;
-        const icon = typeIcon(type);
-        if (!icon || icon.includes('loc-type-icon--empty')) return;
+        let icon = typeIcon(type);
+        if (!icon || icon.includes('loc-type-icon--empty')) 
+        {
+          icon = '<span class="loc-type-icon loc-type-icon--text">' +
+          type +  
+          '</span>';
+
+            //return; // Previously showed no icon, only do this if a direction cannot be established.
+        }
         const labelEl  = tab.querySelector('.neighbor-tab-label');
         const arrowEl  = tab.querySelector('.neighbor-tab-arrow');
         if (!labelEl) return;
