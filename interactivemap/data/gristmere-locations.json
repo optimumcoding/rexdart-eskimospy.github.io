@@ -6,7 +6,7 @@
     { "dir": "nw", "label": "Morrowick",          "href": "map-morrowick.html",       "type": "town", "edge": "corner" },
     { "dir": "nw",  "label": "Eastern Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map", "edge": "corner" },
     { "dir": "n",  "label": "Northern Reaches", "href": "map-gristmere-north.html", "type": "map" },
-    { "dir": "n",  "label": "Thistlewood Forest", "href": "map-gristmere-north.html#location-3", "type": "forest" },
+    { "dir": "n",  "label": "Thistlemoor Forest", "href": "map-gristmere-north.html#location-3", "type": "forest" },
     { "dir": "n",  "label": "Ore Trade Road", "href": "map-gristmere-north.html#location-7", "type": "road" },
     { "dir": "n",  "label": "Ferrin Cambray Attack", "href": "map-gristmere-north.html#location-8", "type": "landmark" },
     { "dir": "n",  "label": "The Bone Cairns", "href": "map-gristmere-north.html#location-5", "type": "ruin" },
