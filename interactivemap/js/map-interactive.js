@@ -818,7 +818,6 @@
 
   function showTooltip(text, x, y, leftOf) {
     tooltip.innerHTML = text;
-    console.log(text);
     tooltip.style.display = 'block';
     tooltip.style.top  = (y - 28) + 'px';
     if (leftOf) {
@@ -1092,11 +1091,14 @@
     const vw   = window.innerWidth; //or Viewport?
     const vh   = window.innerHeight; //or Viewport?
     let top  = anchorRect.top - dH - 8;
-    if (top < 4 || top > vh) //Show the dropdown above the anchor point instead of below
+    let bottom = anchorRect.bottom + dH + 8;
+
+    if (top < 4 || bottom <= vh) //Show the dropdown above the anchor point instead of below
     {
       top = anchorRect.bottom + 8;
     } 
     let left = anchorRect.left;
+    //let right = anchorRect.right;
     left = Math.max(4, Math.min(left, vw - dW - 4));
     top  = Math.max(4, Math.min(top,  vh - dH - 4));
     d.style.top  = top  + 'px';
