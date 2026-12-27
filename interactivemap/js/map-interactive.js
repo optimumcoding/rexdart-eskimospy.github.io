@@ -819,14 +819,55 @@
   function showTooltip(text, x, y, leftOf) {
     tooltip.innerHTML = text;
     tooltip.style.display = 'block';
-    tooltip.style.top  = (y - 28) + 'px';
+    let offsetX = 14;
+    let offsetY = -28;
+    const margin = 8;
+
+    // Position using same logic as positionPopover
+    /* This is a copy of the positionPopover code but realigned for use with the dropdown */
+    /* "tooltip" is a global variable */
+    const dW = tooltip.offsetWidth  || 80;
+    const dH = tooltip.offsetHeight || 20;
+    const vw   = window.innerWidth; //or Viewport?
+    const vh   = window.innerHeight; //or Viewport?
+
+    let top  = y + offsetY - margin;
+    //let bottom = dH - y + offsetY + margin;
+    let left = x + offsetX - margin;
+    //let right = dW - x + offsetX + margin;
+
+    //tooltip.style.top  = y + offsetY + 'px';
+
     if (leftOf) {
       // Position right edge to the left of cursor — measure after display:block
-      const w = tooltip.offsetWidth || 80;
-      tooltip.style.left = Math.max(4, x - w - 8) + 'px';
+      //const width = tooltip.offsetWidth || 80;
+      left = Math.max(4, left - dW);
     } else {
-      tooltip.style.left = (x + 14) + 'px';
+      //left = x + offsetX ;  //Default position
     }
+
+    left = Math.max(4, Math.min(left, left + vw - dW));
+    top  = Math.max(4, Math.min(top,  top + vh - dH));
+
+    if (top < 4 || top + dH + margin >= vh) //Show the tooltip above the anchor point instead of below
+    {
+      top = Math.max(4, vh - margin - dH);  //Anchor to bottom if we overflow the margin + the viewport height (i.e. the window)
+    } 
+    tooltip.style.top  = top  + 'px';
+
+    if (left < 4 || left + dW + margin >= vw) {
+      // Position right edge to the left of cursor — measure after display:block
+      //const width = tooltip.offsetWidth || 80;
+          tooltip.style.left = Math.max(4, left - dW) + 'px';
+
+    } else {
+          tooltip.style.left = (left)+ 'px';
+
+
+    }
+
+    console.log("left: " + left + "  top: " + top); 
+
   }
 
   function hideTooltip() {
