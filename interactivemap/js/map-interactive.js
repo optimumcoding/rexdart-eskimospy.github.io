@@ -865,9 +865,6 @@
 
 
     }
-
-    console.log("left: " + left + "  top: " + top); 
-
   }
 
   function hideTooltip() {
