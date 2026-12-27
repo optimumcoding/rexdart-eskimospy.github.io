@@ -19,38 +19,76 @@
       "id": 2,
       "name": "Stoneford",
       "type": "village",
+      "coords": [ 1164, 630, 1346, 765],
+      "hotspot": "legend",
       "no_scroll": true,
       "desc": "A small farming village along the Vallorca River — home to the Wardens.",
-      "href": "map-stoneford.html"
+      "href": "map-stoneford.html",
+      "images": [
+        {
+          "src": "../locations/riverside2.jpg",
+          "caption": "Stoneford, a hamlet on the Vallorca"
+        },
+        {
+          "src": "../locations/riverside.jpg",
+          "caption": "The Vallorca at Stoneford"
+        }
+      ]
     },
     {
       "id": 3,
       "name": "Brackenford",
       "type": "village",
+      "coords": [ 734, 686, 975, 795],
+      "hotspot": "legend",
       "no_scroll": true,
       "desc": "A village west of Stoneford on the Vallorca. The Wardens last found it emptied of its people.",
-      "href": "map-brackenford.html"
+      "href": "map-brackenford.html",
+      "images": [
+        {
+          "src": "../locations/brackenford.jpg",
+          "caption": "Brackenford"
+        }
+      ]
     },
     {
       "id": 4,
       "name": "Morrowick",
       "type": "town",
+      "coords": [ 1555, 639, 1736, 805],
+      "hotspot": "legend",
       "no_scroll": true,
       "desc": "A town on the Vallorca east of Stoneford with a thriving ore trade.",
-      "href": "map-morrowick.html"
+      "href": "map-morrowick.html",
+      "images": [
+        {
+          "src": "../locations/morrowick.jpg",
+          "caption": "Morrowick on the Vallorca"
+        }
+      ]
     },
     {
       "id": 5,
       "name": "Gristmere",
       "type": "town",
+      "coords": [ 1830, 839, 2022, 975],
+      "hotspot": "legend",
       "no_scroll": true,
       "desc": "A walled town further east along the Vallorca, whose economy depends on ore from the Briarhollow Knolls.",
-      "href": "map-gristmere.html"
+      "href": "map-gristmere.html",
+      "images": [
+        {
+          "src": "../locations/gristmere.jpg",
+          "caption": "Gristmere"
+        }
+      ]
     },
     {
       "id": 6,
       "name": "Willip",
       "type": "city",
+      "coords": [ 2082, 948, 2455, 1265],
+      "hotspot": "legend",
       "no_scroll": true,
       "desc": "A city on the Nyr Dyv at the mouth of the Vallorca.",
       "href": "map-willip.html"
@@ -59,31 +97,70 @@
       "id": 7,
       "name": "Harrowstead",
       "type": "town",
+      "coords": [ 805, 950, 1014, 1078],
+      "hotspot": "legend",
+      "no_scroll": true,
+      "desc": "A settlement due south of Brackenford, in the direction the [Brackenford](map-brackenford.html) villagers were taken after {{npc:Isolde|Isolde's}} [ceremony](map-brackenford.html#location-5).  The handler for {{npc:vrath|Vrath's}} Seekers of {{god:Iuz}} cell, {{npc:halveth|Brother Halveth}}, is known to be hiding here.",
       "known": [
-        "The grain convoy was to pass through Kelbrook after Stoneford, then back east toward Harrowstead."
+        "The grain convoy was to pass through {{8|Kelbrook}} after Stoneford, then back east toward Harrowstead.",
+        "Betsy's testimony from Brackenford suggested the fleeing villagers headed toward Harrowstead.",
+        "Documents recovered from the Seekers of Iuz cell confirmed that their handler, {{npc:Brother Halveth}}, is currently based in Harrowstead. The Wardens chose to leave this thread for another day."
+      ],
+      "connections": [
+        "[Chronicle IV — Leaving Brackenford](../chronicle-4.html#leaving-brackenford) — Betsy the mule saw wagons leave town heading south.",
+        "[Chronicle VI](../chronicle-6.html) — Seekers' notes confirmed Brother Halveth is in Harrowstead."
+      ],
+      "npcs": [
+        {
+          "name": "Brother Halveth",
+          "role": "Seekers of Iuz handler",
+          "note": "The handler for Vrath's Seeker cell, confirmed to be hiding in Harrowstead. The Wardens have not yet moved on this lead."
+        }
+      ],
+      "images": [
+        {
+          "src": "../maps/crypt-map.jpg",
+          "caption": "This map was collected from the Seekers at the Crypt of 100 Kings",
+          "anchor": "bottom-left"
+        }
       ]
     },
     {
       "id": 8,
       "name": "Kelbrook",
       "type": "town",
+      "coords": [ 1339, 905, 1492, 999],
+      "hotspot": "legend",
+      "no_scroll": true,
       "known": [
         "The grain convoy was to pass through Kelbrook after Stoneford."
       ]
     },
     {
       "id": 9,
-      "name": "Thistlemoor",
+      "name": "Thistlemoor Forest",
       "type": "forest",
+      "coords": [ 1924, 650, 2189, 827],
+      "hotspot": "legend",
+      "no_scroll": true,
       "known": [
         "The Wardens tracked the gnoll warband into the Thistlemoor Forest and defeated them here.",
         "The posse camp from Gristmere was decimated before the Wardens arrived. Dell built a small pyre for the dead."
+      ],
+      "images": [
+        {
+          "src": "../locations/thistlemoor.jpg",
+          "caption": "The remains of the Gristmere Mercenary Camp in the Thistlemoor Forest"
+        }
       ]
     },
     {
       "id": 10,
       "name": "Briarhollow Knolls",
       "type": "mountain",
+      "coords": [ 1662, 409, 2086, 517],
+      "hotspot": "legend",
+      "no_scroll": true,
       "known": [
         "Gristmere's economy depends heavily on ore from the Briarhollow Knolls.",
         "Vrak and his gnoll pack had lived unnoticed here for years before being pressed back into service by agents of Iuz.",
@@ -94,10 +171,19 @@
       "id": 11,
       "name": "Crypt of 100 Kings",
       "type": "ruin",
+      "coords": [ 1556, 823, 1734, 933],
+      "hotspot": "legend",
+      "no_scroll": true,
       "known": [
         "The resting place of Flan kings, south of Morrowick. After the Wardens left, it sank back into the ground.",
         "The lower gallery held 16 esteemed warriors — the most trusted men and women of the Flannish kings.",
         "The Wardens defeated an Iuz grave-robbing party called The Seekers here."
+      ],
+      "images": [
+        {
+          "src": "../locations/crypt.jpg",
+          "caption": "The Crypt of 100 Kings"
+        }
       ]
     },
     {
@@ -118,7 +204,10 @@
     {
       "id": 15,
       "name": "Tinmere",
-      "type": "town"
+      "type": "town",
+      "coords": [ 2213, 769, 2395, 906],
+      "hotspot": "legend",
+      "no_scroll": true
     },
     {
       "id": 16,
@@ -138,7 +227,10 @@
     {
       "id": 19,
       "name": "The Bone Cairns",
-      "type": "ruin"
+      "type": "ruin",
+      "coords": [ 1831, 521, 1990, 603],
+      "hotspot": "legend",
+      "no_scroll": true
     },
     {
       "id": 20,
@@ -174,14 +266,26 @@
       "id": 26,
       "name": "Iron Fang Watch",
       "type": "castle",
+      "coords": [ 957, 592, 1109, 676],
+      "hotspot": "legend",
+      "no_scroll": true,
       "desc": "The ruin of an old Flannish watchtower in the center of the Brackenveil Forest, near the Trade Road. Bandits loyal to the Black Rider used it as a forward camp."
     },
     {
       "id": 27,
-      "name": "Brackenveil Wood",
+      "name": "Brackenveil Forest",
       "type": "forest",
+      "coords": [ 881, 364, 1181, 579],
+      "hotspot": "legend",
+      "no_scroll": true,
       "known": [
         "The Wardens found a garden of basilisk-petrified statues here, and the Black Rider's empty camp."
+      ],
+      "images": [
+        {
+          "src": "../locations/brackenveil.jpg",
+          "caption": "The Brakenveil Forest"
+        }
       ]
     },
     {
