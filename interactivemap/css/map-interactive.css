@@ -858,6 +858,30 @@ body.lightbox-open { overflow: hidden; }
 }
 .drawer-npc-note { color: var(--ink); opacity: .75; font-size: 14px; }
 
+button.drawer-icon, .drawer-button{
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background: none;
+  border: 1px solid var(--gold);
+  color: var(--crimson);
+  cursor: pointer;
+}
+
+button.drawer-icon:hover, .drawer-button:hover {
+background: #fff8e4;
+}
+
+@media(min-width:900px){
+  #map-drawer.map-drawer-position-relative.open {
+    position: relative;
+    height: calc(100vh - 124px);
+  }
+}
 /* ── NPC mini portrait carousel ─────────────────────────────────────────── */
 /* Fits in the same 56×56 slot as a regular portrait img.                   */
 .npc-mini-carousel {

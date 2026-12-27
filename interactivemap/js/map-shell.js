@@ -292,8 +292,12 @@ const ALL_MAPS = [
           '<div class="drawer-header">' +
             '<h3 id="drawer-title"></h3>' +
             '<div class="drawer-header-actions">' +
-              '<button class="drawer-locs-btn" aria-label="Open locations list" aria-controls="map-loclist" title="Locations">' +
+              '<button class="drawer-locs-btn" aria-label="Open locations list" aria-controls="map-loclist" title="Locations" style="display: none;">' + 
                 '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5a3 3 0 0 1 6 0"/><path d="M7 8h10l-1 11H8z"/><path d="M6 21h12"/><path d="M12 11c2 2 2 5 0 5s-2-3 0-5z"/></svg>' +
+              '</button>' +
+              '<button class="drawer-button drawer-change-position-btn" aria-label="Toggle drawer anchoring" title="Drawer Anchor State" style="">' + //Hiding this button for now (not working yet)
+                `<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">` +
+                `<path d="M1 5V1h4"/><path d="M11 1h4v4"/><path d="M15 11v4h-4"/><path d="M5 15H1v-4"/>` +
               '</button>' +
               '<button class="drawer-focus-btn" aria-label="Reset map to overview" title="Reset overview"></button>' +
               '<button class="drawer-close" aria-label="Close location details">' +

@@ -808,6 +808,13 @@
       }
       updateFocusBtn();
     }
+
+    if (e.target.closest('.drawer-change-position-btn'))
+    {
+
+        document.getElementById("map-drawer").classList.toggle("map-drawer-position-relative");
+
+    }
   });
   btnLocs.addEventListener('click', () => {
     if (loclist.classList.contains('open')) closeLoclist();
