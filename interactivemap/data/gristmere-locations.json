@@ -891,10 +891,12 @@
           "label": "Events",
           "icon": "star",
           "text": [ 
-            "The council member Yusuf gave Jacques a prayer that he has known since childhood.",
-            "- It was used to enchant the water given to the members of the court.",
-            "The council members drank water (with the suspected replacements drinking more), but suddenly they burst.",
-            "- This is similar to what happened with {{npc:Courtney Cambray}} and {{npc:Lucie Krieger}} in Morrowick."
+            "The council member Yusuf gave [[Jacques]] a prayer that he has known since childhood.",
+            "- The prayer was used to enchant the water given to the members of the court.",
+            "During the council meeting, [[Aether]] noted the quick intake of water by the suspected four on the council (who didn't seem to talk much and voted in unison), and alerted {{npc:Awarnach}} to halt refilling the water.",
+            "The suspected members of the **Drowned Court** started having ill effects from the enchantment, and began to have skin and flesh peel away, with three of them bursting.  The clone of Yusuf remained (Aether quickly gave them water from their waterskin so he can be questioned).",
+            "- This is similar to what happened with {{npc:Courtney Cambray}} and {{npc:Lucie Krieger}} in Morrowick.",
+            "The duplicate Yusuf seemed to not realize they were a clone, but had some memories that the real Yusuf had.  He did explain that {{npc:Prentis Vole}} did force the four of them to vote on a specific property ordernance recently."
           ] 
         },
         {
@@ -936,7 +938,8 @@
       "connections": [
         "[The Road to Gristmere](map-morrowick.html#location-17) - Describes events where {{npc:Courtney Cambray}} and {{npc:Lucie Krieger}} were intercepted by the Wardens who similarly burst into water like the cloned council members did.",
         "[The Old Flan Bridge](map-morrowick.html#location-19) - Suspected activity by the Drowned Court happened here.",
-        "[Weighing House](map-gristmere.html#location-6) - Where {{npc:Prentis Vole}} revealed his true form, and was experimenting with cloning the council and the {{npc:Luella De Bethencourt|Bailiff Luella}} along with {{npc:Awarnach De Bethencourt|Awarnach}}."
+        "[Weighing House](map-gristmere.html#location-6) - Where {{npc:Prentis Vole}} revealed his true form, and was experimenting with cloning the council and the {{npc:Luella De Bethencourt|Bailiff Luella}} along with {{npc:Awarnach De Bethencourt|Awarnach}}.",
+        "{{4|The Plowing Rooster}} — Planning for this interrogation took place in the common room at the Plowing Rooster"
       ],
       "npcs": [
         {
