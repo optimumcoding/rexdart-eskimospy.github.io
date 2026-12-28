@@ -29,7 +29,7 @@ interactivemap/
   images/
     *.png / *.jpg / *.svg  — image assets used directly by map pages
   scripts/
-    extract-bmp-coords.py   — cartography tool: reads a colour-overlay BMP and
+    extract-bmp-coords.py   — cartography tool: reads a color-overlay BMP and
                               prints hotspot bounding boxes to paste into a
                               locations JSON as "coords" arrays. Takes a BMP
                               file path as a CLI argument. No output file.

@@ -10,7 +10,7 @@ Usage:
 Background
 ──────────
 When adding a new interactive map, the cartographer fills each location label
-banner with a solid dark colour in an overlay BMP (same pixel dimensions as
+banner with a solid dark color in an overlay BMP (same pixel dimensions as
 the source map JPG).  This script reads that BMP, finds every region of near-
 black pixels, runs a simple connected-component labelling pass, and prints the
 bounding box of each significant region as a JSON coords array ready to paste
@@ -18,7 +18,7 @@ into the locations JSON file.
 
 The BMP must be:
   • The same natural pixel dimensions as the map image (width × height).
-  • 32-bit colour (no palette).  24-bit BMPs work too — see BPP note below.
+  • 32-bit color (no palette).  24-bit BMPs work too — see BPP note below.
   • Stored with a standard Windows BITMAPV4/V5 DIB header (offset 14).
 
 Output

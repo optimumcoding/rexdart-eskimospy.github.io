@@ -286,7 +286,7 @@ const ALL_MAPS = [
       '<div class="map-gutter map-gutter--right" aria-hidden="true"></div>' +
 
       '<!-- Detail drawer -->' +
-      '<div id="map-drawer" role="dialog" aria-modal="true" aria-label="Location details" hidden>' +
+      '<div id="map-drawer" class="map-drawer-position-relative" role="dialog" aria-modal="true" aria-label="Location details" hidden>' +
         '<div class="drawer-resize-handle" aria-hidden="true"></div>' +
         '<div class="drawer-scroll">' +
           '<div class="drawer-header">' +

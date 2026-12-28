@@ -421,9 +421,11 @@
       sec('Rumors', renderParas(loc.rumors, true), { format: 'italic' });
     }
 
-    // 4. History — preset: muted, collapsed
+    // 4. History — preset: not-muted, collapsed
+    // BUG: Muted causing issues with nested areas (bulleted lists), becoming additionally muted (opacity grows within the bulleted list).
+    // Muted is still an option for the user.
     if (loc.history && loc.history.length) {
-      sec('History', renderParas(loc.history), { format: 'muted', collapsed: true });
+      sec('History', renderParas(loc.history), { /*format: 'muted',*/ collapsed: true });
     }
 
     // 5. Custom sections
@@ -1910,7 +1912,7 @@
     const frameW = marginEl.offsetWidth  || scaledW;
     const frameH = marginEl.offsetHeight || scaledH;
     marginEl.style.marginLeft   = frameW < vw ? Math.floor((vw - frameW) / 2) + 'px' : '0';
-    marginEl.style.marginTop    = frameH < vh ? Math.floor((vh - frameH) / 2) + 'px' : '0';
+    marginEl.style.marginTop    = ( !isMobile() && frameH < vh) ? Math.floor((vh - frameH) / 2) + 'px' : '0';  //A zero forces the map to anchor to the top, we want to do this in mobile mode.
     marginEl.style.marginRight  = '0';
     marginEl.style.marginBottom = '0';
     marginEl.style.transform    = '';   // clear any leftover transform from old code
@@ -1972,6 +1974,14 @@
     updateZoomLabel();
   }
 
+  /*
+   * Proposal: The zoom function, when a zoom reset occurs, should do the following
+   * - MOBILE: The zoom should be anchored to the top of the map (accounting for neighbors), and expand normally (accounting for neighbors) to the left/right.
+   * - MOBILE: Additionally, if the zoom is very small after the readjustment (e.g. < 20%), the zoom level should then (still anchored to the top)  zoom to 50% and center itself horizontally.
+   * - NON-MOBILE: No Change (center the zoom as it does now).
+   * The Challenge is to detect when we are on mobile (  max-width: 899px ) and non-mobile ( max-width: 900px )
+   * I will attempt to set the anchor point to the north to understand how the code works.
+   */
   function zoomToFit() {
     // Bands (N/S/W/E) are fixed-size CSS elements that don't scale with the image.
     // We need to fit the image into the viewport space left over after the bands.

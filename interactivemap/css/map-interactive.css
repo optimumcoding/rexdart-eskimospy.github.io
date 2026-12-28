@@ -4,6 +4,17 @@
    Requires the site's style.css to be loaded first (uses its CSS variables).
    ========================================================================== */
 
+:root {
+  --header--height: 1.4rem;
+  --header--padding-top: 18px;
+  --header--padding-bottom: 16px;
+  --header--border-bottom-width: 6px;
+  --header--misc-gap: 4px;
+
+  --header--total-height: calc(var(--header--height, 1.4rem) + var(--header--padding-top, 18px) + var(--header--padding-bottom, 16px) + var(--header--border-bottom-width, 6px) + var(--header--misc-gap, 4px));
+
+  --drawer--starting-height: 50dvh;
+}
 /* ---- Page overrides: full-bleed map, no max-width on main ---- */
 /* With overflow: clip, this fixes an animation bug in Firefox when the current location sidebar slides in */
 main.map-page { max-width: none; padding: 0; gap: 0; position: relative; overflow: clip; } 
@@ -15,19 +26,20 @@ main.map-page { max-width: none; padding: 0; gap: 0; position: relative; overflo
 html { touch-action: manipulation; }
 
 /* - Mobile view for header always on map pages - */
-  header{max-height: 5rem; display:grid;grid-template-columns:56px 1fr;column-gap:12px;align-items:center;padding:18px 16px 16px;text-align:left;
+  header{max-height: var(--header--height, 1.4rem); display:grid;grid-template-columns:56px 1fr;column-gap:12px;align-items:unset;padding:var(--header--padding-top, 18px) 16px var(--header--padding-bottom, 16px) ;text-align:left;
   position: fixed;
   top: 0;
   }
   header::after{inset:6px}
   header::before{display:none; grid-column:1;grid-row:1 / span .5;width:56px;height:56px;margin:0;}
-  header h1{grid-column-start:1;grid-column-end:3;grid-row:1;font-size:clamp(21px,6.4vw,21px);text-align:center;}
+  header h1{grid-column-start:1;grid-column-end:3;grid-row:1;font-size:clamp(21px,6.4vw,21px);text-align:left;padding-left:36px;}
   header p{grid-column:2;margin-top:2px;font-size:15px}
-  header div.map-zoom-controls{grid-column:1;grid-row:3;margin-top: 22px; margin-left: 0px;}
-  header div.banner-box{grid-column-start:1;grid-column-end:3;grid-row:2}
+  header div.map-zoom-controls{position: absolute; grid-column:1;grid-row:3;top: var(--header--total-height); margin-left: 0px;}
+  header .banner{margin-top: -18px;}
+  header div.banner-box{grid-column-start:1;grid-column-end:3;grid-row:1; padding-top: 2px;}
 
 @media(max-width:640px) {
-  header h1{grid-column-start:1;grid-column-end:3;grid-row:1;font-size:clamp(21px,6.4vw,21px);text-align:center;}
+  header h1{grid-column-start:1;grid-column-end:3;grid-row:1;font-size:clamp(21px,6.4vw,21px);text-align:left;}
   header::before{display: none;}
 }
 
@@ -103,6 +115,16 @@ html { touch-action: manipulation; }
 }
 @media (min-width: 900px) {
   .map-toolbar { padding-left: 80px; padding-right: 80px; }
+
+  header .banner p {
+    font-size: 19px;
+  }
+
+}
+
+@media (max-width: 899px) {
+  header .banner p { font-size: 10px;}
+  header h1 { font-size: 10px; align-self: center; padding-top:1rem;}
 }
 .map-zoom-controls {
   display: flex;
@@ -266,8 +288,8 @@ html { touch-action: manipulation; }
   /*background: var(--parchment);*/
   /* Height: fill remaining viewport below toolbar + site header.
      padding-bottom reserves space for mobile browser chrome + home indicator. */
-  height: calc(100vh - 120px);  /*Previously 180px just like mobile */
-  height: calc(100dvh - 120px);  /*Previously 180px just like mobile */
+  height: calc(100vh - var(--header--total-height, 1.4rem));  /*Previously 180px just like mobile */
+  height: calc(100dvh - var(--header--total-height, 1.4rem));  /*Previously 180px just like mobile */
   /*padding-bottom: env(safe-area-inset-bottom, 0px);*/
   cursor: grab;
   box-sizing: border-box;
@@ -417,7 +439,7 @@ html { touch-action: manipulation; }
 
     /* Controls the maximum width for the drawer when open, JS might compute a value higher than this, but this will clamp it */
     max-width: 60%;
-    min-height: 100%; /*BUG: Workaround for overriding the height stored in the inline CSS, as that height should be getting unset when switching from mobile and non-mobile views */
+    min-height: 100%; /*Workaround for overriding the height stored in the inline CSS*/
     opacity: 1;
 
    }
@@ -440,7 +462,7 @@ html { touch-action: manipulation; }
   #map-drawer {
     position: fixed;
     left: 0; right: 0; bottom: 0;
-    height: 60vh;
+    height: var(--drawer--starting-height, 30dvh);
     flex-direction: column;
     transform: translateY(100%);
     border-bottom: none;
@@ -453,7 +475,7 @@ html { touch-action: manipulation; }
     transform: translateY(0); 
   
       /* Controls the maximum height for the drawer when open, JS might compute a value higher than this, but this will clamp it */
-    max-height: 60%;
+    max-height: calc(100dvh - var(--header--total-height) * 2);
 
     min-width: 100%; /*BUG: Workaround for overriding the width stored in the inline CSS, as that height should be getting unset when switching from mobile and non-mobile views */
     /* min-width is already set in map-drawer above */
@@ -879,9 +901,9 @@ background: #fff8e4;
 @media(min-width:900px){
   #map-drawer.map-drawer-position-relative.open {
     position: relative;
-    height: calc(100vh - 124px);
-    min-height: calc(100vh - 124px);
-    max-height: calc(100vh - 124px);
+    height: calc(100vh - var(--header--total-height, 1.4rem));
+    min-height: calc(100vh - var(--header--total-height, 1.4rem));
+    max-height: calc(100vh - var(--header--total-height, 1.4rem));
 
   }
 }

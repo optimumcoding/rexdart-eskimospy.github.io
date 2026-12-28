@@ -216,6 +216,7 @@ The following describes a single entry in `locations[]`:
   //                  "wide": full-width carousel above the NPC name/note block,
   //                  using the same infrastructure as location images[]. Default
   //                  anchor "top" (favours head region). Use for scene-level art.
+  //                  BUG: "wide" is bugged, as while it shows the correct image, it reuses the portrait lightbox of the default carousel in the same open location in the drawer (based on the portrait's index).  
   //   href:          optional explicit link URL for the portrait and name.
   //                  When omitted, the engine auto-resolves via the PARTY roster (by
   //                  label match) or the NPC_HREFS table (by name match). Only needed
@@ -404,7 +405,7 @@ All icons in `LOCATION_ICONS` **must** follow these rules:
 
 ```
 width="1em" height="1em"   — size follows CSS font-size on .loc-type-icon
-fill="currentColor"        — colour follows CSS (gold in list, blue in drawer h3)
+fill="currentColor"        — color follows CSS (gold in list, blue in drawer h3)
 aria-hidden="true"         — decorative; screen readers skip it
 viewBox="0 0 W H"          — use the source file's native viewBox
 ```
@@ -417,7 +418,7 @@ attributes before inlining. Keep only the geometry elements.
 `tent.svg`, `mountain-cave.svg`). Avoid `fill="#fff"` interior paths — they
 break on non-white backgrounds.
 
-**Colour source files** (`mountain-color.svg`, `wheat-color.svg`, etc.) use
+**color source files** (`mountain-color.svg`, `wheat-color.svg`, etc.) use
 hardcoded fills and live in `data/icons/` as references only; they are not
 inlined directly.
 
@@ -437,7 +438,7 @@ just like HTML class names: `"format": "list italic"`.
 | `list` | Each text array item is a `<li>` — forced list regardless of `- ` prefixes. |
 | `links` | Each text array item is rendered as markup and displayed as a link-list row. Best used with `{{id}}` or `[label](url)` items. Falls back to plain text if no link token is present. |
 | `italic` | Body text rendered in italics. |
-| `muted` | Label and body text rendered at reduced opacity — good for subdued context. |
+| `muted` | Label and body text rendered at reduced opacity — good for subdued context. (BUG: Nested elements, like bulleted lists, are reduced in opacity a second time (remove this parenthesed comment once fixed)) |
 | `callout` | Highlighted box — draws attention to important notes or quest hooks. |
 
 ---
@@ -451,8 +452,10 @@ or customise them via `sections[]` when needed.
 | Field | Equivalent `sections[]` entry |
 |-------|-------------------------------|
 | `rumors` | `{ "label": "Rumors", "format": "list italic", "icon": "gaming", "text": [...] }` |
-| `history` | `{ "label": "History", "format": "muted", "collapsed": true, "text": [...] }` |
+| `history` | `{ "label": "History", "collapsed": true, "text": [...] }` |
 | `connections` | `{ "label": "See also", "format": "links", "text": [...] }` |
+
+> **NOTE:** `history` originally had `"format": "muted"`, but this is bugged (nested elements have even further reduced opacity) and has been removed from the default.  You can still use `format: muted` regardless.
 
 **Render order:** shorthand fields always render before custom `sections[]`
 entries, and always after `known`. Specifically:
@@ -574,9 +577,9 @@ degrades gracefully.
 — when referring to Jacques' actual patron. See `UPSTREAM-INTEGRATION.md` → gods.html anchor
 inventory for the full continuity note.
 
-### Standard markdown links and images — `[label](url)` · `![alt](src)`
+### Standard markdown links and images — `[label](url)` · `![alt](src)` (BUGGED: Image links not implemented fully)
 
-Processed at page load by `md-links.js` (loaded on every `map-*.html` page).
+Processed at page load by `md-links.js` (loaded on every `map-*.html` page). *(See note)*
 
 | Syntax | Renders as |
 |--------|-----------|
@@ -589,6 +592,10 @@ Links whose `href` starts with `http`, `https`, or `//` automatically get
 
 Inline images are styled by `.md-inline-img` in `map-page.css`:
 max 200 px wide, gold border, vertically centered with surrounding text.
+
+> NOTE: Processing of these are deferred to the `renderText()` method.  This currently only generates an image (smaller than a carousel), a link to the direct image, and a caption (the `alt` text). 
+> The class name used is `inline-img` (same CSS shared with `md-inline-img`).  Additional classes include `inline-img-container` and `inline-img-caption`.
+> **BUG:** The linked image syntax is **not** working (appears it needs a special case, or a second pass) and isn't handled correctly in `renderText()`.
 
 ### Inline text formatting
 

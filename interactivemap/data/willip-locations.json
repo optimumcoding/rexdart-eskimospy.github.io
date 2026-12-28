@@ -1085,7 +1085,11 @@
       "history": [
         "Willip has long been the commercial and military gateway between the Nyr Dyv and inland Furyondy. The river road runs west through {{gristmere:1|Gristmere}}, {{morrowick:1|Morrowick}}, and on to {{stoneford:1|Stoneford}}.",
         "The city's allegiances during the Greyhawk Wars were complicated by Baron Tervish's cautious neutrality, which some saw as cowardice and others as pragmatism.",
-        "Four of the Wardens have history here: [[Dell]] served at the {{4|Pagoda of Rao}}; [[Aether]] grew up in the {{6|ruined noble house}} to the north; [[Jacques]] ran a betting book at the {{31|City of Willip Market}}; and [[Vesper]] worked the underworld before drifting south to {{stoneford:1|Stoneford}}."
+        "Four of the Wardens have history here:",
+        "- [[Dell]] served at the {{4|Pagoda of Rao}}",
+        "- [[Aether]] grew up in the {{6|ruined noble house}} to the north",
+        "- [[Jacques]] ran a betting book at the {{31|City of Willip Market}}",
+        "- [[Vesper]] worked the underworld before drifting westward to {{stoneford:1|Stoneford}}."
       ],
       "npcs": [],
       "slug": "willip"
