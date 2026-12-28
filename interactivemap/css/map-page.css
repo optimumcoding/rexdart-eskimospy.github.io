@@ -27,7 +27,7 @@ header nav { display: none; }
 body::before,
 body::after { display: none; }
 
-/* Map Room link inside the crimson ribbon — keep cream colour on crimson bg */
+/* Map Room link inside the crimson ribbon — keep cream color on crimson bg */
 header p a { color: var(--cream); text-decoration: underline; opacity: 0.85; }
 header p a:hover { color: #fff; opacity: 1; }
 
@@ -294,9 +294,24 @@ color: var(--gold-title);
   }
 }
 
-/* ---- Inline images produced by md-links.js -------------------------------- */
-.md-inline-img { max-width: 200px; height: auto; vertical-align: middle; border: 2px solid var(--gold); border-radius: 2px; }
+/* ---- Inline images produced by md-links.js and in current location drawer -------------------------------- */
+.md-inline-img, .inline-img { max-width: 200px; height: auto; vertical-align: middle; border: 2px solid var(--gold); border-radius: 2px; justify-content: middle;}
 
+/* ---- Inline images in current location ---- */
+.inline-img-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.inline-img-caption {
+  margin: 0;
+  padding: 6px 20px 0;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--ink, black);
+  opacity: .65;
+  text-align: center;
+}
 /* ==========================================================================
    Map-picker dropdown panel
    ========================================================================== */

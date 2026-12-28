@@ -150,6 +150,16 @@
         "{{npc:Kessel Duchamp}}, a travelling minstrel, was staying here and tipped [[Vesper]] toward a man who could move goods quietly.",
         "The Wardens celebrated here with [[Topher]] after the resolution of the gnoll threat."
       ],
+      "sections":[
+        { 
+          "label": "After Exposing the Drowned Court",
+          "icon": "star",
+          "text":[
+            "After the interrogations at the {{24|Council's meeting}}, the town said farewell to the Wardens with gifts.",
+            "The {{npc:Luella De Bethencourt|Bailiff Luella}} gave a mission to the Wardens: Get an important letter to the **Knights of the Heart** located somewhere in [Willip](map-willip.html).  "
+          ]
+        }
+      ],
       "connections": [
         "{{5|Bailiff's Office}} — the Bailiff's account was paying for the Wardens' rooms.",
         "{{16|To De Bauvais Farm}} — Idina De Bauvais was brought here to recover.",
@@ -301,7 +311,9 @@
         "{{npc:Osmund Pike}} is the lead clerk. He was nervous and evasive when the Wardens questioned him, eventually admitting he had posted the levy notice at the {{15|Currin Farm}} on Vole's behalf.",
         "{{npc:Prentis Vole}} was supposedly based here — but was never found at his desk. {{npc:Osmund Pike|Pike}} was keeping *two sets of books*: the figures on the Weighing House table matched the drovers' logs exactly, while the version in Vole's office showed lower weights.",
         "[[Topher]] discovered {{npc:Mathilde Ferrars}} caged in a **flooded chamber** beneath the building, along with four glass-lidded sarcophagi holding half-formed bodies.",
-        "The Wardens fought {{npc:Prentis Vole}} in the flooded chamber below, where *his body unraveled into something monstrous*. He is part of the Drowned Court."
+        "The Wardens fought {{npc:Prentis Vole}} in the flooded chamber below, where *his body unraveled into something monstrous*. He is part of the Drowned Court.",
+        "The {{npc:Luella|Bailiff Luella}} and {{npc:Awarnach}} were summoned on the bequest of [[Frances]].  The Bailiff was suprised to find *\"half of the council\"* in the chamber.",
+        "A plan was hatched to interrogate the cloned members of the town council {{24|at the council meeting}} the next day."
       ],
       "history": [
         "The Weighing House has long served as the neutral point between Gristmere's competing ore trading firms. The Crown's decision to post a Collector here shifted the balance of power in the town significantly.",
@@ -315,7 +327,8 @@
         "[Chronicle VII — Beneath the Weighing House](../chronicle-7.html#beneath-the-weighing-house) — the confrontation with Prentis Vole in the flooded chamber below.",
         "[Weighing House Cart Tally](../handouts.html#tally) — the official weights record, lower than the drovers' logs.",
         "[Aldus Vance's Drover's Book](../handouts.html#drover) — the drover's logbook found at Vrak's Hollow that exposed the discrepancy.",
-        "[The Collector's Private Ore Levy Account](../handouts.html#ore-levy) — Vole's private skimming ledger found in the building."
+        "[The Collector's Private Ore Levy Account](../handouts.html#ore-levy) — Vole's private skimming ledger found in the building.",
+        "{{24|Council's House}} - A private home used to conduct official town business."
       ],
       "gm": {
         "notes": [
@@ -862,6 +875,75 @@
         }
       ],
       "slug": "briarhollow-knolls"
+    },
+    {
+      "id": 24,
+      "name": "The Council's House",
+      "type": "residence",
+      "desc": "An opulent house usually used for dignataries, but it commonly functions as where the Council Members meet.",
+      "known": [
+        "A plan was hatched to interrogate the **Drowned Court** as four of the council members were suspected as being clones, as per the observations at the {{6|Weighing House}} during one of the nights in town.",
+        "![Clones seen in pods underneath the Weighing House](../scenes/part-7-9.jpg)"
+      ],
+      
+      "sections": [
+        {
+          "label": "Events",
+          "icon": "star",
+          "text": [ 
+            "The council member Yusuf gave Jacques a prayer that he has known since childhood.",
+            "- It was used to enchant the water given to the members of the court.",
+            "The council members drank water (with the suspected replacements drinking more), but suddenly they burst.",
+            "- This is similar to what happened with {{npc:Courtney Cambray}} and {{npc:Lucie Krieger}} in Morrowick."
+          ] 
+        },
+        {
+        "label": "Flan Prayer",
+        "icon": "book",
+        "text": [
+          "*Yusuf provided this prayer to [[Jacques]].*",
+          "**Flan**",
+
+        { "block": "verse", "lines": [
+            "Vael, kala vesh.",
+            "Sael es mir. Nir es mir.",
+            "Adren, a-ethran.",
+            "Fenn ki sael."
+            ] },
+        "**Common**",
+            { "block": "verse", "lines": [
+            "Old Vael, hear our plea.",
+            "Clean is the water. Life is the water.",
+            "Adren, do not rise.",
+            "Run clean" 
+        ] }
+      ] },
+      {
+        "label": "Council Members",
+        "icon": "guild",
+        "text": [
+          "- **Yusuf Marchand** - Reps the Fisheries *(Cloned)*",
+          "- **Albreda Quince** - Merchant Guild *(Cloned)*",
+          "- **Mathilde Ferrars** - Merchant Guild *(Cloned)*",
+          "- **Hamo Furrowby** - Farmer *(Cloned)*",
+          "- **Constance Aubernon** - Speaker of the Council",
+          "- **Gilbert Mortain** - Millers",
+          "- **Odelina Hartwell** - Craft Trades"
+        ]
+      }
+    
+      ],
+      "connections": [
+        "[The Road to Gristmere](map-morrowick.html#location-17) - Describes events where {{npc:Courtney Cambray}} and {{npc:Lucie Krieger}} were intercepted by the Wardens who similarly burst into water like the cloned council members did.",
+        "[The Old Flan Bridge](map-morrowick.html#location-19) - Suspected activity by the Drowned Court happened here.",
+        "[Weighing House](map-gristmere.html#location-6) - Where {{npc:Prentis Vole}} revealed his true form, and was experimenting with cloning the council and the {{npc:Luella De Bethencourt|Bailiff Luella}} along with {{npc:Awarnach De Bethencourt|Awarnach}}."
+      ],
+      "npcs": [
+        {
+          "name": "Yusuf Marchand", "role": "Council Member (Fisherman)", "note": "Human Male - Member of the council who was rescued under the {{6|Weighing House}}.  Provided the prayer to [[Jacques]].  The **clone** of Yusuf was interrogated here with Yusuf in distraught of what he has seen."
+        }
+      ]
+
     }
   ]
 }

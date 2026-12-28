@@ -1687,10 +1687,13 @@
   function renderText(str) {
     if (!str) return '';
     // Combined token regex — order matters: longer/specific patterns first
-    const TOKEN = /\[\[([^\]]+)\]\]|\{\{([^}]+)\}\}|\*\*(.+?)\*\*|__(.+?)__|~~(.+?)~~|`([^`]+)`|\[([^\]]+)\]\(([^)]+)\)|\*([^*]+)\*/g;
+    const TOKEN = /\[\[([^\]]+)\]\]|\{\{([^}]+)\}\}|\*\*(.+?)\*\*|__(.+?)__|~~(.+?)~~|`([^`]+)`|!\[([^\]]*)\]\(([^)]+)\)|\[([^\]]*)\]\(([^)]+)\)|\*([^*]+)\*/g;
     let result = '';
     let last = 0;
     let m;
+    let images = false;
+    let secondpasstoken = /\[([^\]]*)\]\(([^)]+)\)/g;
+
     while ((m = TOKEN.exec(str)) !== null) {
       result += esc(str.slice(last, m.index));
       if (m[1] !== undefined) {
@@ -1780,13 +1783,17 @@
       } else if (m[4] !== undefined) { result += `<u>${renderText(m[4])}</u>`;
       } else if (m[5] !== undefined) { result += `<s>${renderText(m[5])}</s>`;
       } else if (m[6] !== undefined) { result += `<code>${esc(m[6])}</code>`;
-      } else if (m[7] !== undefined) { // [label](url)
-        result += `<a href="${esc(m[8])}" rel="noopener">${esc(m[7])}</a>`; //target="_blank" removed
-      } else if (m[9] !== undefined) { result += `<em>${renderText(m[9])}</em>`;
+      } else if (m[7] !== undefined) { // ![alt](src)  NOTE: (Not coded yet) If this is in the format [![alt](src)](url), this requires a separate (or possibly second) pass so that m[9] can eventually be matched against this.
+        result += `<p class="inline-img-container"><a href="${esc(m[8])}" rel="noopener"><img src="${esc(m[8])}" alt="${esc(m[7])}" loading="lazy" class="inline-img"></a><span class="inline-img-caption">${esc(m[7])}</span></p>`; //target="_blank" removed
+        images = true;
+      } else if (m[9] !== undefined) { // [label](url)
+        result += `<a href="${esc(m[10])}" rel="noopener">${esc(m[9])}</a>`; //target="_blank" removed
+      } else if (m[11] !== undefined) { result += `<em>${renderText(m[11])}</em>`;
       }
       last = m.index + m[0].length;
     }
     result += esc(str.slice(last));
+    
     return result;
   }
 

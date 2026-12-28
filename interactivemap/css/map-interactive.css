@@ -880,6 +880,9 @@ background: #fff8e4;
   #map-drawer.map-drawer-position-relative.open {
     position: relative;
     height: calc(100vh - 124px);
+    min-height: calc(100vh - 124px);
+    max-height: calc(100vh - 124px);
+
   }
 }
 /* ── NPC mini portrait carousel ─────────────────────────────────────────── */
