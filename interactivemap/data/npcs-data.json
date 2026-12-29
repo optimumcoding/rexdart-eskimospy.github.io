@@ -564,7 +564,7 @@
     },
     {
       "id": "sally-and-robert-currin",
-      "name": "Sally and Robert Currin",
+      "name": "Sally Currin",
       "section": "gristmere",
       "href": "../npcs.html#sally-and-robert-currin",
       "portrait": "../npc/sally-currin.jpg",
@@ -582,7 +582,29 @@
       "last": "At their farm",
       "aliases": [
         "Sally and Robert Currin",
-        "Sally Currin",
+        "Sally Currin"
+      ],
+      "kind": ""
+    },
+    {
+      "id": "robert-currin",
+      "name": "Robert Currin",
+      "section": "gristmere",
+      "href": "../npcs.html#sally-and-robert-currin",
+      "portrait": "../npc/robert-currin.jpg",
+      "portraits": [
+        {
+          "src": "../npc/robert-currin.jpg",
+          "caption": "Portrait of Robert Currin"
+        },
+        {
+          "src": "../npc/sally-currin.jpg",
+          "caption": "Portrait of Sally Currin"
+        }
+      ],
+      "bio": "The family whose farm outside Gristmere was attacked by gnolls.",
+      "last": "At their farm",
+      "aliases": [
         "Robert Currin"
       ],
       "kind": ""

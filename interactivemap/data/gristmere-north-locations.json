@@ -19,7 +19,9 @@
       "type": "town",
       "hotspot": "legend",
       "pinned": true,
-      "desc": "The walled town on the Vallorca whose ore trade drives the economy of the whole northern region. The Wardens were based here during the investigation into the missing ore wagon drivers.",
+      "no_scroll": true,
+      "coords": [760, 743, 940, 869],
+      "desc"  : "The walled town on the Vallorca whose ore trade drives the economy of the whole northern region. The Wardens were based here during the investigation into the missing ore wagon drivers.",
       "known": [
         "The Wardens were deputized by {{npc:Luella De Bethencourt|Bailiff De Bethencourt}} and investigated the missing drivers, the gnoll warband, and the Crown's Collector {{npc:Prentis Vole}}."
       ],
@@ -38,6 +40,7 @@
       "type": "town",
       "hotspot": "legend",
       "pinned": true,
+      "no_scroll": true,
       "desc": "A market town on the Vallorca to the west of Gristmere, visible at the left edge of this map. The Wardens traveled from Morrowick to Gristmere along the river road.",
       "known": [
         "The road west from Gristmere through the {{7|Ore Trade Road}} leads back to Morrowick."
@@ -45,6 +48,7 @@
       "connections": [
         "[Morrowick Map](map-morrowick.html) — full location detail for the town."
       ],
+      "coords": [287, 366, 539, 629],
       "npcs": [],
       "gm": {
         "status": "draft"
@@ -55,6 +59,9 @@
       "id": 3,
       "name": "Thistlemoor Forest",
       "type": "forest",
+      "hotspot": "legend",
+      "no_scroll": true,
+      "coords": [877, 405, 1283, 656],
       "desc": "The dense forest north of Gristmere along the ore wagon trail. The town's mercenary posse made camp here — marked on this survey as the *Gristmere Mercenary Camp* — and was destroyed by {{npc:Huntmaster Vrak|Vrak's}} gnoll warband before the Wardens arrived.",
       "known": [
         "The Gristmere posse camp was established in a clearing within the forest. Only bones and wreckage remained when the Wardens found it.",
@@ -98,6 +105,9 @@
       "id": 4,
       "name": "Briarhollow Knolls",
       "type": "mountain",
+      "hotspot": "legend",
+      "no_scroll": true,
+      "coords": [439, 0, 1048, 192],
       "desc": "The hilly mining region at the north of this map, source of the ore that drives Gristmere's economy. The Gristmere-controlled mining claims are marked here on the survey.",
       "known": [
         "{{npc:Huntmaster Vrak}} and his pack lived in a hollow here for years after the Greyhawk Wars — until agents of {{god:Iuz}} re-enslaved them two months before the Wardens arrived.",
@@ -132,6 +142,9 @@
       "id": 5,
       "name": "The Bone Cairns",
       "type": "ruin",
+      "hotspot": "legend",
+      "no_scroll": true,
+      "coords": [716, 196, 949, 301],
       "desc": "A cluster of ancient stone cairns in the Briarhollow Knolls, visible on the survey between the mining claims and the Thistlemoor Forest. Their origin is not recorded in Gristmere's histories.",
       "known": [],
       "connections": [
@@ -150,12 +163,25 @@
       "id": 6,
       "name": "The Currin Farm Fire",
       "type": "fire_cutout",
+      "hotspot": "legend",
+      "no_scroll": true,
+      "coords": [527, 675, 830, 752],
       "desc": "The Currin Farm, northwest of Gristmere's North Gate, marked on this survey as *The Farm Fire* — the site of the gnoll raid led by {{npc:Skarn the Red Jawed}} in which the barn was burned.",
       "known": [
         "The farm was attacked at night by gnolls led by {{npc:Skarn the Red Jawed}}. The barn was destroyed; the house was saved by the town's fire brigade.",
         "The Wardens arrived during the raid and fought off the gnolls. [[Theron]] appeared here and fought alongside them for the **first time**.",
-        "[[Jacques]] administered rites for the two farmhands killed by {{npc:Skarn the Red Jawed|Skarn}}, and consoled {{npc:Sally Currin}}.",
-        "Later, when the Wardens were returning from the {{briarhollow-knolls|Briarhollow Knolls}}, a Crown levy notice was tacked to the farm's front gate by {{npc:Osmund Pike}} on {{npc:Prentis Vole|Vole's}} behalf — assessing tax on the destroyed property."
+        "[[Jacques]] administered rites for the two farmhands killed by {{npc:Skarn the Red Jawed|Skarn}}, and consoled {{npc:Sally Currin}}."
+      ],
+      "sections":
+      [
+        {
+          "label": "Return from Briarhollow Knolls",
+          "icon": "mountain",
+          "text" : [
+            "Later, when the Wardens were returning from the {{briarhollow-knolls|Briarhollow Knolls}}, a Crown levy notice was tacked to the farm's front gate by {{npc:Osmund Pike}} on {{npc:Prentis Vole|Vole's}} behalf — assessing tax on the destroyed property.",
+            "![Notice of Assessment attached to the gate of the Currin Farm](../handouts/currin-notice.png) {{npc:Robert Currin|Robert}} was ready to confront Vole himself, but the Wardens told him we would investigate."
+              ]
+        }
       ],
       "connections": [
         "[Currin Farm](map-gristmere.html#location-15) — Additional information can be found here",
@@ -195,7 +221,9 @@
       "id": 7,
       "name": "Ore Trade Road",
       "type": "road",
-      "pinned": "bottom",
+      "hotspot": "legend",
+      "no_scroll": true,
+      "coords": [634, 496, 847, 541],
       "desc": "The ore wagon trail running north from Gristmere's North Gate through the Thistlemoor Forest to the Briarhollow Knolls mines. Called the *Ore Trade Road* on this survey.",
       "known": [
         "The Wardens traveled north on this road to investigate the missing ore wagon drivers.",
@@ -216,6 +244,9 @@
       "id": 8,
       "name": "Ferrin Cambray Attack",
       "type": "landmark",
+      "hotspot": "legend",
+      "no_scroll": true,
+      "coords": [651, 329, 955, 402],
       "desc": "The site on the Ore Trade Road marked on this survey as the *Ferrin Cambray Attack* — where the ore wagon posse was ambushed by {{npc:Huntmaster Vrak|Vrak's}} gnolls. {{npc:Ferrin Cambray}} was the sole survivor.",
       "known": [
         "{{npc:Ferrin Cambray}}, a Gristmere town guard, was the only person to survive the initial gnoll attack on the wagon posse. He was found wounded near the road and brought back to the [Plowing Rooster](map-gristmere.html#location-4) to recover.",
@@ -243,8 +274,11 @@
       "name": "Surveyor's Notes",
       "type": "school",
       "pinned": "bottom",
+      "hotspot": "legend",
+      "no_scroll": true,
       "desc": "Notes from this survey concerning the marches about Gristmere on movement toward the mines.",
       "known": [],
+      "coords": [0, 0, 275, 275 ],
       "connections": [],
       "npcs": [],
       "gm": {
@@ -286,7 +320,9 @@
       "id": 10,
       "name": "Vinters Rest",
       "type": "town",
-      "pinned": "bottom",
+      "hotspot": "legend",
+      "no_scroll": true,
+      "coords": [1366, 0, 1581, 126],
       "desc": "A settlement to the northeast, visible in the top-right corner of this survey.",
       "known": [],
       "connections": [],
@@ -300,8 +336,10 @@
       "id": 11,
       "name": "Tinmere",
       "type": "town",
-      "pinned": "bottom",
-      "desc": "A settlement to the east of the Thistlemoor region.",
+      "hotspot": "legend",
+      "no_scroll": true,
+      "coords": [1288, 559, 1513, 736], 
+      "desc": "A settlement to the east of the Thistlemoor region, north-east of Willip.",
       "known": [],
       "connections": [
         "{{9|Surveyor's Notes}} — the surveyor's Nota about increased traffic to the mines is recorded there."
@@ -317,8 +355,10 @@
       "id": 12,
       "name": "Selbrook",
       "type": "town",
-      "pinned": "bottom",
+      "hotspot": "legend",
+      "no_scroll": true,
       "desc": "A settlement to the southwest, visible at the bottom-left corner of this survey.",
+      "coords": [19, 771, 170, 915],
       "known": [],
       "connections": [],
       "npcs": [],
@@ -331,6 +371,9 @@
       "id": 16,
       "name": "Idina De Bauvais Attack",
       "type": "landmark",
+      "hotspot": "legend",
+      "no_scroll": true,
+      "coords": [937, 724, 1258, 797],
       "desc": "The road north-east out of Gristmere leads toward the De Bauvais farmstead where the attack occurred.",
       "known": [
         "{{npc:Idina De Bauvais}} was attacked by gnolls in the night at her farm east of Gristmere. She was brought to the {{4|Plowing Rooster}} to recover."
@@ -353,6 +396,7 @@
       "name": "The Crypt of 100 Kings",
       "type": "ruin",
       "hotspot": "legend",
+      "no_scroll": true,
       "desc": "The Flannish ruins south of Morrowick said to be a tomb the Flan had constructed long ago.",
       "coords": [
         261,
@@ -385,7 +429,21 @@
         "hidden": false,
         "status": "ready"
       }
-    }    
+    },
+    {
+      "id": 18,
+      "name": "Willip",
+      "type": "city",
+      "hotspot": "legend",
+      "no_scroll": true,
+      "coords": [1178, 862, 1400, 940],
+      "desc": "A city on the Nyr Dyv at the mouth of the Vallorca, in the south-east of this survey.",
+      "href": "map-willip.html",
+      "connections": [
+        "[Map of Willip](map-willip.html)"
+      ]
+
+    }
   ]
   
 }

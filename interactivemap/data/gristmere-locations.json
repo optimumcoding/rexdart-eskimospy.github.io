@@ -156,7 +156,7 @@
           "icon": "star",
           "text":[
             "After the interrogations at the {{24|Council's meeting}}, the town said farewell to the Wardens with gifts.",
-            "The {{npc:Luella De Bethencourt|Bailiff Luella}} gave a mission to the Wardens: Get an important letter to the **Knights of the Heart** located somewhere in [Willip](map-willip.html).  "
+            "The {{npc:Luella De Bethencourt|Bailiff Luella}} gave a mission to the Wardens: Get an important letter to the **Knights of the Hart** located somewhere in [Willip](map-willip.html).  "
           ]
         }
       ],
@@ -576,6 +576,24 @@
         "[[Jacques]] administered rites for the two farmhands killed by {{npc:Skarn the Red Jawed|Skarn}}, and consoled {{npc:Sally Currin}}.",
         "A Crown levy notice was tacked to the farm's front gate by {{npc:Osmund Pike}} on {{npc:Prentis Vole|Vole's}} behalf — assessing tax on the destroyed property. {{npc:Robert Currin}} asked the Wardens to take it up with Vole.",
         "Skarn's attack was an *escalation beyond his orders* — the gnolls had been told to disrupt the ore trade, not burn farms. {{npc:Huntmaster Vrak|Vrak}} confirmed this."
+      ],
+      "sections":
+      [
+        {
+          "label": "Return from Briarhollow Knolls",
+          "icon": "mountain",
+          "text" : [
+            "Later, when the Wardens were returning from the {{briarhollow-knolls|Briarhollow Knolls}}, a Crown levy notice was tacked to the farm's front gate by {{npc:Osmund Pike}} on {{npc:Prentis Vole|Vole's}} behalf — assessing tax on the destroyed property.",
+            "![Notice of Assessment attached to the gate of the Currin Farm](../handouts/currin-notice.png) {{npc:Robert Currin|Robert}} was ready to confront Vole himself, but the Wardens told him we would investigate."
+              ]
+        },
+        {
+          "label": "After exposing the Drowned Court",
+          "icon": "farm",
+          "text" : [
+            "[[Dell]] paid a visit to the farm before leaving town, and to help the struggling farm, he cast a spell which would provide a bountiful harvest for the Currins."
+          ]
+        }
       ],
       "connections": [
         "{{18|Thistlemoor Forest}} — Skarn's gnolls came from Vrak's camp to the north.",
