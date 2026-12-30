@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T19:34:30Z",
+  "generated": "2026-12-30T20:59:03Z",
   "brackenford": {
     "the-crooked-oar-inn": {
       "id": 1,
@@ -104,6 +104,554 @@
     "11": {
       "slug": "river-vallorca",
       "name": "River Vallorca"
+    }
+  },
+  "brackenveil": {
+    "bell-and-buckle": {
+      "id": 1,
+      "name": "Bell and Buckle Inn"
+    },
+    "1": {
+      "slug": "bell-and-buckle",
+      "name": "Bell and Buckle Inn"
+    },
+    "the-basilisks-garden": {
+      "id": 2,
+      "name": "The Basilisk's Garden"
+    },
+    "2": {
+      "slug": "the-basilisks-garden",
+      "name": "The Basilisk's Garden"
+    },
+    "basilisks-garden": {
+      "id": 2,
+      "name": "The Basilisk's Garden"
+    },
+    "garden-of-statues": {
+      "id": 2,
+      "name": "The Basilisk's Garden"
+    },
+    "flannish-mound": {
+      "id": 3,
+      "name": "The Flannish Mound"
+    },
+    "3": {
+      "slug": "flannish-mound",
+      "name": "The Flannish Mound"
+    },
+    "rundown-camp": {
+      "id": 4,
+      "name": "Rundown Logging Camp"
+    },
+    "4": {
+      "slug": "rundown-camp",
+      "name": "Rundown Logging Camp"
+    },
+    "abandoned-camp": {
+      "id": 5,
+      "name": "Abandoned Camp"
+    },
+    "5": {
+      "slug": "abandoned-camp",
+      "name": "Abandoned Camp"
+    },
+    "iron-fang-watch": {
+      "id": 6,
+      "name": "Iron Fang Watch"
+    },
+    "6": {
+      "slug": "iron-fang-watch",
+      "name": "Iron Fang Watch"
+    },
+    "flannish-ruins": {
+      "id": 7,
+      "name": "Flannish Ruins"
+    },
+    "7": {
+      "slug": "flannish-ruins",
+      "name": "Flannish Ruins"
+    },
+    "brackenford": {
+      "id": 8,
+      "name": "Brackenford"
+    },
+    "8": {
+      "slug": "brackenford",
+      "name": "Brackenford"
+    },
+    "the-weeping-stones": {
+      "id": 9,
+      "name": "The Weeping Stones"
+    },
+    "9": {
+      "slug": "the-weeping-stones",
+      "name": "The Weeping Stones"
+    },
+    "weeping-stones": {
+      "id": 9,
+      "name": "The Weeping Stones"
+    },
+    "harrowstead": {
+      "id": 10,
+      "name": "Harrowstead"
+    },
+    "10": {
+      "slug": "harrowstead",
+      "name": "Harrowstead"
+    },
+    "oakenshire": {
+      "id": 11,
+      "name": "Oakenshire"
+    },
+    "11": {
+      "slug": "oakenshire",
+      "name": "Oakenshire"
+    },
+    "fairhallow": {
+      "id": 12,
+      "name": "Fairhallow"
+    },
+    "12": {
+      "slug": "fairhallow",
+      "name": "Fairhallow"
+    },
+    "morrowick": {
+      "id": 13,
+      "name": "Morrowick"
+    },
+    "13": {
+      "slug": "morrowick",
+      "name": "Morrowick"
+    },
+    "brackenveil-forest": {
+      "id": 14,
+      "name": "Brackenveil Forest"
+    },
+    "14": {
+      "slug": "brackenveil-forest",
+      "name": "Brackenveil Forest"
+    },
+    "copse-of-trees": {
+      "id": 15,
+      "name": "Copse of Trees"
+    },
+    "15": {
+      "slug": "copse-of-trees",
+      "name": "Copse of Trees"
+    },
+    "trade-road": {
+      "id": 16,
+      "name": "Trade Road"
+    },
+    "16": {
+      "slug": "trade-road",
+      "name": "Trade Road"
+    },
+    "stoneford": {
+      "id": 17,
+      "name": "Stoneford"
+    },
+    "17": {
+      "slug": "stoneford",
+      "name": "Stoneford"
+    },
+    "river-vallorca": {
+      "id": 20,
+      "name": "River Vallorca"
+    },
+    "20": {
+      "slug": "river-vallorca",
+      "name": "River Vallorca"
+    }
+  },
+  "eastern-furyondy": {
+    "eastern-furyondy-region": {
+      "id": 1,
+      "name": "Eastern Furyondy Region"
+    },
+    "1": {
+      "slug": "eastern-furyondy-region",
+      "name": "Eastern Furyondy Region"
+    },
+    "stoneford": {
+      "id": 2,
+      "name": "Stoneford"
+    },
+    "2": {
+      "slug": "stoneford",
+      "name": "Stoneford"
+    },
+    "brackenford": {
+      "id": 3,
+      "name": "Brackenford"
+    },
+    "3": {
+      "slug": "brackenford",
+      "name": "Brackenford"
+    },
+    "morrowick": {
+      "id": 4,
+      "name": "Morrowick"
+    },
+    "4": {
+      "slug": "morrowick",
+      "name": "Morrowick"
+    },
+    "gristmere": {
+      "id": 5,
+      "name": "Gristmere"
+    },
+    "5": {
+      "slug": "gristmere",
+      "name": "Gristmere"
+    },
+    "willip": {
+      "id": 6,
+      "name": "Willip"
+    },
+    "6": {
+      "slug": "willip",
+      "name": "Willip"
+    },
+    "harrowstead": {
+      "id": 7,
+      "name": "Harrowstead"
+    },
+    "7": {
+      "slug": "harrowstead",
+      "name": "Harrowstead"
+    },
+    "kelbrook": {
+      "id": 8,
+      "name": "Kelbrook"
+    },
+    "8": {
+      "slug": "kelbrook",
+      "name": "Kelbrook"
+    },
+    "thistlemoor-forest": {
+      "id": 9,
+      "name": "Thistlemoor Forest"
+    },
+    "9": {
+      "slug": "thistlemoor-forest",
+      "name": "Thistlemoor Forest"
+    },
+    "briarhollow-knolls": {
+      "id": 10,
+      "name": "Briarhollow Knolls"
+    },
+    "10": {
+      "slug": "briarhollow-knolls",
+      "name": "Briarhollow Knolls"
+    },
+    "crypt-of-100-kings": {
+      "id": 11,
+      "name": "Crypt of 100 Kings"
+    },
+    "11": {
+      "slug": "crypt-of-100-kings",
+      "name": "Crypt of 100 Kings"
+    },
+    "temple-of-the-silent-gods": {
+      "id": 12,
+      "name": "Temple of the Silent Gods"
+    },
+    "12": {
+      "slug": "temple-of-the-silent-gods",
+      "name": "Temple of the Silent Gods"
+    },
+    "sepulcher-of-st-erris": {
+      "id": 13,
+      "name": "Sepulcher of St. Erris"
+    },
+    "13": {
+      "slug": "sepulcher-of-st-erris",
+      "name": "Sepulcher of St. Erris"
+    },
+    "vinters-rest": {
+      "id": 14,
+      "name": "Vinters Rest"
+    },
+    "14": {
+      "slug": "vinters-rest",
+      "name": "Vinters Rest"
+    },
+    "tinmere": {
+      "id": 15,
+      "name": "Tinmere"
+    },
+    "15": {
+      "slug": "tinmere",
+      "name": "Tinmere"
+    },
+    "wailing-copse": {
+      "id": 16,
+      "name": "Wailing Copse"
+    },
+    "16": {
+      "slug": "wailing-copse",
+      "name": "Wailing Copse"
+    },
+    "ironroot-grove": {
+      "id": 17,
+      "name": "Ironroot Grove"
+    },
+    "17": {
+      "slug": "ironroot-grove",
+      "name": "Ironroot Grove"
+    },
+    "greyfen-bluffs": {
+      "id": 18,
+      "name": "Greyfen Bluffs"
+    },
+    "18": {
+      "slug": "greyfen-bluffs",
+      "name": "Greyfen Bluffs"
+    },
+    "the-bone-cairns": {
+      "id": 19,
+      "name": "The Bone Cairns"
+    },
+    "19": {
+      "slug": "the-bone-cairns",
+      "name": "The Bone Cairns"
+    },
+    "bone-cairns": {
+      "id": 19,
+      "name": "The Bone Cairns"
+    },
+    "house-of-seven-doors": {
+      "id": 20,
+      "name": "House of Seven Doors"
+    },
+    "20": {
+      "slug": "house-of-seven-doors",
+      "name": "House of Seven Doors"
+    },
+    "weeping-monastery": {
+      "id": 21,
+      "name": "Weeping Monastery"
+    },
+    "21": {
+      "slug": "weeping-monastery",
+      "name": "Weeping Monastery"
+    },
+    "blackbriar-stand": {
+      "id": 22,
+      "name": "Blackbriar Stand"
+    },
+    "22": {
+      "slug": "blackbriar-stand",
+      "name": "Blackbriar Stand"
+    },
+    "ravenshire": {
+      "id": 23,
+      "name": "Ravenshire"
+    },
+    "23": {
+      "slug": "ravenshire",
+      "name": "Ravenshire"
+    },
+    "the-warlords-ossuary": {
+      "id": 24,
+      "name": "The Warlord's Ossuary"
+    },
+    "24": {
+      "slug": "the-warlords-ossuary",
+      "name": "The Warlord's Ossuary"
+    },
+    "warlords-ossuary": {
+      "id": 24,
+      "name": "The Warlord's Ossuary"
+    },
+    "hanging-pillars-of-st-aethein": {
+      "id": 25,
+      "name": "Hanging Pillars of St. Aethein"
+    },
+    "25": {
+      "slug": "hanging-pillars-of-st-aethein",
+      "name": "Hanging Pillars of St. Aethein"
+    },
+    "iron-fang-watch": {
+      "id": 26,
+      "name": "Iron Fang Watch"
+    },
+    "26": {
+      "slug": "iron-fang-watch",
+      "name": "Iron Fang Watch"
+    },
+    "brackenveil-forest": {
+      "id": 27,
+      "name": "Brackenveil Forest"
+    },
+    "27": {
+      "slug": "brackenveil-forest",
+      "name": "Brackenveil Forest"
+    },
+    "lycmere": {
+      "id": 28,
+      "name": "Lycmere"
+    },
+    "28": {
+      "slug": "lycmere",
+      "name": "Lycmere"
+    },
+    "fairhallow": {
+      "id": 29,
+      "name": "Fairhallow"
+    },
+    "29": {
+      "slug": "fairhallow",
+      "name": "Fairhallow"
+    },
+    "oakenshire": {
+      "id": 30,
+      "name": "Oakenshire"
+    },
+    "30": {
+      "slug": "oakenshire",
+      "name": "Oakenshire"
+    },
+    "barleyholt": {
+      "id": 31,
+      "name": "Barleyholt"
+    },
+    "31": {
+      "slug": "barleyholt",
+      "name": "Barleyholt"
+    },
+    "dunnmere": {
+      "id": 32,
+      "name": "Dunnmere"
+    },
+    "32": {
+      "slug": "dunnmere",
+      "name": "Dunnmere"
+    },
+    "dunford-hallow": {
+      "id": 33,
+      "name": "Dunford Hallow"
+    },
+    "33": {
+      "slug": "dunford-hallow",
+      "name": "Dunford Hallow"
+    },
+    "ashenhall": {
+      "id": 34,
+      "name": "Ashenhall"
+    },
+    "34": {
+      "slug": "ashenhall",
+      "name": "Ashenhall"
+    },
+    "fenwatch": {
+      "id": 35,
+      "name": "Fenwatch"
+    },
+    "35": {
+      "slug": "fenwatch",
+      "name": "Fenwatch"
+    },
+    "gloamhallow": {
+      "id": 36,
+      "name": "Gloamhallow"
+    },
+    "36": {
+      "slug": "gloamhallow",
+      "name": "Gloamhallow"
+    },
+    "sunken-chapel-of-the-veil": {
+      "id": 37,
+      "name": "Sunken Chapel of the Veil"
+    },
+    "37": {
+      "slug": "sunken-chapel-of-the-veil",
+      "name": "Sunken Chapel of the Veil"
+    },
+    "oakshadow-vale": {
+      "id": 38,
+      "name": "Oakshadow Vale"
+    },
+    "38": {
+      "slug": "oakshadow-vale",
+      "name": "Oakshadow Vale"
+    },
+    "stormcrag-hills": {
+      "id": 39,
+      "name": "Stormcrag Hills"
+    },
+    "39": {
+      "slug": "stormcrag-hills",
+      "name": "Stormcrag Hills"
+    },
+    "stonetread-heights": {
+      "id": 40,
+      "name": "Stonetread Heights"
+    },
+    "40": {
+      "slug": "stonetread-heights",
+      "name": "Stonetread Heights"
+    },
+    "dreadwood-thickets": {
+      "id": 41,
+      "name": "Dreadwood Thickets"
+    },
+    "41": {
+      "slug": "dreadwood-thickets",
+      "name": "Dreadwood Thickets"
+    },
+    "wolfsrun-forest": {
+      "id": 42,
+      "name": "Wolfsrun Forest"
+    },
+    "42": {
+      "slug": "wolfsrun-forest",
+      "name": "Wolfsrun Forest"
+    },
+    "embercrest-hills": {
+      "id": 43,
+      "name": "Embercrest Hills"
+    },
+    "43": {
+      "slug": "embercrest-hills",
+      "name": "Embercrest Hills"
+    },
+    "greenwood-verge": {
+      "id": 44,
+      "name": "Greenwood Verge"
+    },
+    "44": {
+      "slug": "greenwood-verge",
+      "name": "Greenwood Verge"
+    },
+    "the-barrow-fens": {
+      "id": 45,
+      "name": "The Barrow Fens"
+    },
+    "45": {
+      "slug": "the-barrow-fens",
+      "name": "The Barrow Fens"
+    },
+    "barrow-fens": {
+      "id": 45,
+      "name": "The Barrow Fens"
+    },
+    "hollowmere-wilds": {
+      "id": 46,
+      "name": "Hollowmere Wilds"
+    },
+    "46": {
+      "slug": "hollowmere-wilds",
+      "name": "Hollowmere Wilds"
+    },
+    "vallorca-river": {
+      "id": 47,
+      "name": "Vallorca River"
+    },
+    "47": {
+      "slug": "vallorca-river",
+      "name": "Vallorca River"
     }
   },
   "gristmere": {
@@ -237,11 +785,11 @@
     },
     "to-de-bauvais-farm": {
       "id": 16,
-      "name": "To De Bauvais Farm"
+      "name": "De Bauvais Farm"
     },
     "16": {
       "slug": "to-de-bauvais-farm",
-      "name": "To De Bauvais Farm"
+      "name": "De Bauvais Farm"
     },
     "road-to-briarhollow-knolls": {
       "id": 17,
@@ -306,6 +854,160 @@
     "23": {
       "slug": "briarhollow-knolls",
       "name": "Briarhollow Knolls"
+    },
+    "the-councils-house": {
+      "id": 24,
+      "name": "The Council's House"
+    },
+    "24": {
+      "slug": "the-councils-house",
+      "name": "The Council's House"
+    },
+    "councils-house": {
+      "id": 24,
+      "name": "The Council's House"
+    }
+  },
+  "gristmere-north": {
+    "gristmere": {
+      "id": 1,
+      "name": "Gristmere"
+    },
+    "1": {
+      "slug": "gristmere",
+      "name": "Gristmere"
+    },
+    "morrowick": {
+      "id": 2,
+      "name": "Morrowick"
+    },
+    "2": {
+      "slug": "morrowick",
+      "name": "Morrowick"
+    },
+    "thistlemoor-forest": {
+      "id": 3,
+      "name": "Thistlemoor Forest"
+    },
+    "3": {
+      "slug": "thistlemoor-forest",
+      "name": "Thistlemoor Forest"
+    },
+    "gristmere-mercenary-camp": {
+      "id": 3,
+      "name": "Thistlemoor Forest"
+    },
+    "mercenary-camp": {
+      "id": 3,
+      "name": "Thistlemoor Forest"
+    },
+    "briarhollow-knolls": {
+      "id": 4,
+      "name": "Briarhollow Knolls"
+    },
+    "4": {
+      "slug": "briarhollow-knolls",
+      "name": "Briarhollow Knolls"
+    },
+    "the-bone-cairns": {
+      "id": 5,
+      "name": "The Bone Cairns"
+    },
+    "5": {
+      "slug": "the-bone-cairns",
+      "name": "The Bone Cairns"
+    },
+    "bone-cairns": {
+      "id": 5,
+      "name": "The Bone Cairns"
+    },
+    "currin-farm-fire": {
+      "id": 6,
+      "name": "The Currin Farm Fire"
+    },
+    "6": {
+      "slug": "currin-farm-fire",
+      "name": "The Currin Farm Fire"
+    },
+    "currin-farm": {
+      "id": 6,
+      "name": "The Currin Farm Fire"
+    },
+    "farm-fire": {
+      "id": 6,
+      "name": "The Currin Farm Fire"
+    },
+    "ore-trade-road": {
+      "id": 7,
+      "name": "Ore Trade Road"
+    },
+    "7": {
+      "slug": "ore-trade-road",
+      "name": "Ore Trade Road"
+    },
+    "ferrin-cambray-attack": {
+      "id": 8,
+      "name": "Ferrin Cambray Attack"
+    },
+    "8": {
+      "slug": "ferrin-cambray-attack",
+      "name": "Ferrin Cambray Attack"
+    },
+    "surveyors-notes": {
+      "id": 9,
+      "name": "Surveyor's Notes"
+    },
+    "9": {
+      "slug": "surveyors-notes",
+      "name": "Surveyor's Notes"
+    },
+    "vinters-rest": {
+      "id": 10,
+      "name": "Vinters Rest"
+    },
+    "10": {
+      "slug": "vinters-rest",
+      "name": "Vinters Rest"
+    },
+    "tinmere": {
+      "id": 11,
+      "name": "Tinmere"
+    },
+    "11": {
+      "slug": "tinmere",
+      "name": "Tinmere"
+    },
+    "selbrook": {
+      "id": 12,
+      "name": "Selbrook"
+    },
+    "12": {
+      "slug": "selbrook",
+      "name": "Selbrook"
+    },
+    "to-de-bauvais-farm": {
+      "id": 16,
+      "name": "Idina De Bauvais Attack"
+    },
+    "16": {
+      "slug": "to-de-bauvais-farm",
+      "name": "Idina De Bauvais Attack"
+    },
+    "crypt-of-100-kings": {
+      "id": 17,
+      "name": "The Crypt of 100 Kings"
+    },
+    "17": {
+      "slug": "crypt-of-100-kings",
+      "name": "The Crypt of 100 Kings"
+    },
+    "willip": {
+      "id": 18,
+      "name": "Willip"
+    },
+    "18": {
+      "slug": "willip",
+      "name": "Willip"
     }
   },
   "morrowick": {
@@ -492,6 +1194,528 @@
     "22": {
       "slug": "morrowick",
       "name": "Morrowick"
+    }
+  },
+  "northern-marches": {
+    "the-northern-marches": {
+      "id": 1,
+      "name": "The Northern Marches"
+    },
+    "1": {
+      "slug": "the-northern-marches",
+      "name": "The Northern Marches"
+    },
+    "northern-marches": {
+      "id": 1,
+      "name": "The Northern Marches"
+    },
+    "critwall": {
+      "id": 2,
+      "name": "Critwall"
+    },
+    "2": {
+      "slug": "critwall",
+      "name": "Critwall"
+    },
+    "critwall-bridge": {
+      "id": 3,
+      "name": "Critwall Bridge"
+    },
+    "3": {
+      "slug": "critwall-bridge",
+      "name": "Critwall Bridge"
+    },
+    "gorsend": {
+      "id": 4,
+      "name": "Gorsend"
+    },
+    "4": {
+      "slug": "gorsend",
+      "name": "Gorsend"
+    },
+    "shield-lands": {
+      "id": 5,
+      "name": "Shield Lands"
+    },
+    "5": {
+      "slug": "shield-lands",
+      "name": "Shield Lands"
+    },
+    "admundfort": {
+      "id": 56,
+      "name": "Admundfort"
+    },
+    "56": {
+      "slug": "admundfort",
+      "name": "Admundfort"
+    },
+    "wellborne-castle": {
+      "id": 6,
+      "name": "Wellborne Castle"
+    },
+    "6": {
+      "slug": "wellborne-castle",
+      "name": "Wellborne Castle"
+    },
+    "westkeep": {
+      "id": 7,
+      "name": "Westkeep"
+    },
+    "7": {
+      "slug": "westkeep",
+      "name": "Westkeep"
+    },
+    "veng-beacon": {
+      "id": 8,
+      "name": "Veng Beacon"
+    },
+    "8": {
+      "slug": "veng-beacon",
+      "name": "Veng Beacon"
+    },
+    "veng-hythe": {
+      "id": 9,
+      "name": "Veng Hythe"
+    },
+    "9": {
+      "slug": "veng-hythe",
+      "name": "Veng Hythe"
+    },
+    "kestrel-tor": {
+      "id": 10,
+      "name": "Kestrel Tor"
+    },
+    "10": {
+      "slug": "kestrel-tor",
+      "name": "Kestrel Tor"
+    },
+    "herechel": {
+      "id": 11,
+      "name": "Herechel"
+    },
+    "11": {
+      "slug": "herechel",
+      "name": "Herechel"
+    },
+    "veng-ferry-station": {
+      "id": 12,
+      "name": "Veng Ferry Station"
+    },
+    "12": {
+      "slug": "veng-ferry-station",
+      "name": "Veng Ferry Station"
+    },
+    "shieldwatch-hold": {
+      "id": 13,
+      "name": "Shieldwatch Hold"
+    },
+    "13": {
+      "slug": "shieldwatch-hold",
+      "name": "Shieldwatch Hold"
+    },
+    "thornwick-cross": {
+      "id": 14,
+      "name": "Thornwick Cross"
+    },
+    "14": {
+      "slug": "thornwick-cross",
+      "name": "Thornwick Cross"
+    },
+    "gullhaven": {
+      "id": 15,
+      "name": "Gullhaven"
+    },
+    "15": {
+      "slug": "gullhaven",
+      "name": "Gullhaven"
+    },
+    "hopesend": {
+      "id": 16,
+      "name": "Hopesend"
+    },
+    "16": {
+      "slug": "hopesend",
+      "name": "Hopesend"
+    },
+    "gensal": {
+      "id": 17,
+      "name": "Gensal"
+    },
+    "17": {
+      "slug": "gensal",
+      "name": "Gensal"
+    },
+    "lardon": {
+      "id": 18,
+      "name": "Lardon"
+    },
+    "18": {
+      "slug": "lardon",
+      "name": "Lardon"
+    },
+    "burnt-orchard": {
+      "id": 19,
+      "name": "Burnt Orchard"
+    },
+    "19": {
+      "slug": "burnt-orchard",
+      "name": "Burnt Orchard"
+    },
+    "southkeep": {
+      "id": 20,
+      "name": "Southkeep"
+    },
+    "20": {
+      "slug": "southkeep",
+      "name": "Southkeep"
+    },
+    "axeport": {
+      "id": 21,
+      "name": "Axeport"
+    },
+    "21": {
+      "slug": "axeport",
+      "name": "Axeport"
+    },
+    "scragholme-isle": {
+      "id": 22,
+      "name": "Scragholme Isle"
+    },
+    "22": {
+      "slug": "scragholme-isle",
+      "name": "Scragholme Isle"
+    },
+    "ravenshire": {
+      "id": 23,
+      "name": "Ravenshire"
+    },
+    "23": {
+      "slug": "ravenshire",
+      "name": "Ravenshire"
+    },
+    "saltwick": {
+      "id": 24,
+      "name": "Saltwick"
+    },
+    "24": {
+      "slug": "saltwick",
+      "name": "Saltwick"
+    },
+    "stoneleigh": {
+      "id": 25,
+      "name": "Stoneleigh"
+    },
+    "25": {
+      "slug": "stoneleigh",
+      "name": "Stoneleigh"
+    },
+    "harlowe": {
+      "id": 26,
+      "name": "Harlowe"
+    },
+    "26": {
+      "slug": "harlowe",
+      "name": "Harlowe"
+    },
+    "oakhelm-priory": {
+      "id": 27,
+      "name": "Oakhelm Priory"
+    },
+    "27": {
+      "slug": "oakhelm-priory",
+      "name": "Oakhelm Priory"
+    },
+    "fort-aldric": {
+      "id": 28,
+      "name": "Fort Aldric"
+    },
+    "28": {
+      "slug": "fort-aldric",
+      "name": "Fort Aldric"
+    },
+    "pellmoor": {
+      "id": 29,
+      "name": "Pellmoor"
+    },
+    "29": {
+      "slug": "pellmoor",
+      "name": "Pellmoor"
+    },
+    "aldermoot": {
+      "id": 30,
+      "name": "Aldermoot"
+    },
+    "30": {
+      "slug": "aldermoot",
+      "name": "Aldermoot"
+    },
+    "millbarrow": {
+      "id": 31,
+      "name": "Millbarrow"
+    },
+    "31": {
+      "slug": "millbarrow",
+      "name": "Millbarrow"
+    },
+    "wheatmoor": {
+      "id": 32,
+      "name": "Wheatmoor"
+    },
+    "32": {
+      "slug": "wheatmoor",
+      "name": "Wheatmoor"
+    },
+    "cinderford": {
+      "id": 33,
+      "name": "Cinderford"
+    },
+    "33": {
+      "slug": "cinderford",
+      "name": "Cinderford"
+    },
+    "hoarstone-ring": {
+      "id": 34,
+      "name": "Hoarstone Ring"
+    },
+    "34": {
+      "slug": "hoarstone-ring",
+      "name": "Hoarstone Ring"
+    },
+    "weeping-monastery": {
+      "id": 35,
+      "name": "Weeping Monastery"
+    },
+    "35": {
+      "slug": "weeping-monastery",
+      "name": "Weeping Monastery"
+    },
+    "blackbriar-stand": {
+      "id": 36,
+      "name": "Blackbriar Stand"
+    },
+    "36": {
+      "slug": "blackbriar-stand",
+      "name": "Blackbriar Stand"
+    },
+    "wavecut-shrine": {
+      "id": 37,
+      "name": "Wavecut Shrine"
+    },
+    "37": {
+      "slug": "wavecut-shrine",
+      "name": "Wavecut Shrine"
+    },
+    "vinters-rest": {
+      "id": 38,
+      "name": "Vinters Rest"
+    },
+    "38": {
+      "slug": "vinters-rest",
+      "name": "Vinters Rest"
+    },
+    "warlords-ossuary": {
+      "id": 39,
+      "name": "Warlord's Ossuary"
+    },
+    "39": {
+      "slug": "warlords-ossuary",
+      "name": "Warlord's Ossuary"
+    },
+    "oakshadow-vale": {
+      "id": 40,
+      "name": "Oakshadow Vale"
+    },
+    "40": {
+      "slug": "oakshadow-vale",
+      "name": "Oakshadow Vale"
+    },
+    "fairhallow": {
+      "id": 41,
+      "name": "Fairhallow"
+    },
+    "41": {
+      "slug": "fairhallow",
+      "name": "Fairhallow"
+    },
+    "oakenshire": {
+      "id": 42,
+      "name": "Oakenshire"
+    },
+    "42": {
+      "slug": "oakenshire",
+      "name": "Oakenshire"
+    },
+    "stoneford": {
+      "id": 43,
+      "name": "Stoneford"
+    },
+    "43": {
+      "slug": "stoneford",
+      "name": "Stoneford"
+    },
+    "morrowick": {
+      "id": 44,
+      "name": "Morrowick"
+    },
+    "44": {
+      "slug": "morrowick",
+      "name": "Morrowick"
+    },
+    "gristmere": {
+      "id": 45,
+      "name": "Gristmere"
+    },
+    "45": {
+      "slug": "gristmere",
+      "name": "Gristmere"
+    },
+    "willip": {
+      "id": 46,
+      "name": "Willip"
+    },
+    "46": {
+      "slug": "willip",
+      "name": "Willip"
+    },
+    "brackenford": {
+      "id": 47,
+      "name": "Brackenford"
+    },
+    "47": {
+      "slug": "brackenford",
+      "name": "Brackenford"
+    },
+    "nyr-dyv": {
+      "id": 48,
+      "name": "Nyr Dyv"
+    },
+    "48": {
+      "slug": "nyr-dyv",
+      "name": "Nyr Dyv"
+    },
+    "veng-river": {
+      "id": 49,
+      "name": "Veng River"
+    },
+    "49": {
+      "slug": "veng-river",
+      "name": "Veng River"
+    },
+    "stonetread-heights": {
+      "id": 50,
+      "name": "Stonetread Heights"
+    },
+    "50": {
+      "slug": "stonetread-heights",
+      "name": "Stonetread Heights"
+    },
+    "dreadwood-thickets": {
+      "id": 51,
+      "name": "Dreadwood Thickets"
+    },
+    "51": {
+      "slug": "dreadwood-thickets",
+      "name": "Dreadwood Thickets"
+    },
+    "stormcrag-hills": {
+      "id": 52,
+      "name": "Stormcrag Hills"
+    },
+    "52": {
+      "slug": "stormcrag-hills",
+      "name": "Stormcrag Hills"
+    },
+    "briarhollow-knolls": {
+      "id": 53,
+      "name": "Briarhollow Knolls"
+    },
+    "53": {
+      "slug": "briarhollow-knolls",
+      "name": "Briarhollow Knolls"
+    },
+    "horned-lands": {
+      "id": 54,
+      "name": "Horned Lands"
+    },
+    "54": {
+      "slug": "horned-lands",
+      "name": "Horned Lands"
+    },
+    "thistlemoor-forest": {
+      "id": 55,
+      "name": "Thistlemoor Forest"
+    },
+    "55": {
+      "slug": "thistlemoor-forest",
+      "name": "Thistlemoor Forest"
+    },
+    "crypt-of-100-kings": {
+      "id": 57,
+      "name": "Crypt of 100 Kings"
+    },
+    "57": {
+      "slug": "crypt-of-100-kings",
+      "name": "Crypt of 100 Kings"
+    },
+    "brackenveil-forest": {
+      "id": 58,
+      "name": "Brackenveil Forest"
+    },
+    "58": {
+      "slug": "brackenveil-forest",
+      "name": "Brackenveil Forest"
+    },
+    "white-plume-mountains": {
+      "id": 59,
+      "name": "White Plume Mountains"
+    },
+    "59": {
+      "slug": "white-plume-mountains",
+      "name": "White Plume Mountains"
+    },
+    "tinmere": {
+      "id": 60,
+      "name": "Tinmere"
+    },
+    "60": {
+      "slug": "tinmere",
+      "name": "Tinmere"
+    },
+    "iron-fang-watch": {
+      "id": 61,
+      "name": "Iron Fang Watch"
+    },
+    "61": {
+      "slug": "iron-fang-watch",
+      "name": "Iron Fang Watch"
+    },
+    "vallorca-river": {
+      "id": 62,
+      "name": "Vallorca River"
+    },
+    "62": {
+      "slug": "vallorca-river",
+      "name": "Vallorca River"
+    },
+    "the-bone-cairns": {
+      "id": 63,
+      "name": "The Bone Cairns"
+    },
+    "63": {
+      "slug": "the-bone-cairns",
+      "name": "The Bone Cairns"
+    },
+    "bone-cairns": {
+      "id": 63,
+      "name": "The Bone Cairns"
+    },
+    "harrowstead": {
+      "id": 64,
+      "name": "Harrowstead"
+    },
+    "64": {
+      "slug": "harrowstead",
+      "name": "Harrowstead"
     }
   },
   "stoneford": {
@@ -1084,37 +2308,14 @@
     "51": {
       "slug": "nyr-dyv",
       "name": "Nyr Dyv"
+    },
+    "tinmere": {
+      "id": 52,
+      "name": "Tinmere"
+    },
+    "52": {
+      "slug": "tinmere",
+      "name": "Tinmere"
     }
-  },
-  "gristmere-north": {
-    "1":  { "slug": "gristmere",             "name": "Gristmere" },
-    "2":  { "slug": "morrowick",             "name": "Morrowick" },
-    "3":  { "slug": "thistlemoor-forest",    "name": "Thistlemoor Forest" },
-    "4":  { "slug": "briarhollow-knolls",    "name": "Briarhollow Knolls" },
-    "5":  { "slug": "the-bone-cairns",       "name": "The Bone Cairns" },
-    "6":  { "slug": "currin-farm-fire",      "name": "The Currin Farm Fire" },
-    "7":  { "slug": "ore-trade-road",        "name": "Ore Trade Road" },
-    "8":  { "slug": "ferrin-cambray-attack", "name": "Ferrin Cambray Attack" },
-    "9":  { "slug": "surveyors-notes",       "name": "Surveyor's Notes" },
-    "10": { "slug": "vinters-rest",          "name": "Vinters Rest" },
-    "11": { "slug": "tinmere",               "name": "Tinmere" },
-    "12": { "slug": "selbrook",              "name": "Selbrook" },
-    "gristmere":             { "id": 1,  "name": "Gristmere" },
-    "morrowick":             { "id": 2,  "name": "Morrowick" },
-    "thistlemoor-forest":    { "id": 3,  "name": "Thistlemoor Forest" },
-    "gristmere-mercenary-camp": { "id": 3, "name": "Thistlemoor Forest" },
-    "mercenary-camp":        { "id": 3,  "name": "Thistlemoor Forest" },
-    "briarhollow-knolls":    { "id": 4,  "name": "Briarhollow Knolls" },
-    "the-bone-cairns":       { "id": 5,  "name": "The Bone Cairns" },
-    "bone-cairns":           { "id": 5,  "name": "The Bone Cairns" },
-    "currin-farm-fire":      { "id": 6,  "name": "The Currin Farm Fire" },
-    "currin-farm":           { "id": 6,  "name": "The Currin Farm Fire" },
-    "farm-fire":             { "id": 6,  "name": "The Currin Farm Fire" },
-    "ore-trade-road":        { "id": 7,  "name": "Ore Trade Road" },
-    "ferrin-cambray-attack": { "id": 8,  "name": "Ferrin Cambray Attack" },
-    "surveyors-notes":       { "id": 9,  "name": "Surveyor's Notes" },
-    "vinters-rest":          { "id": 10, "name": "Vinters Rest" },
-    "tinmere":               { "id": 11, "name": "Tinmere" },
-    "selbrook":              { "id": 12, "name": "Selbrook" }
   }
 }

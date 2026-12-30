@@ -3,18 +3,80 @@
     "anchor_debug": true
   },
   "neighbors": [
-    { "dir": "nw", "label": "Morrowick",          "href": "map-morrowick.html",       "type": "town", "edge": "corner" },
-    { "dir": "nw",  "label": "Eastern Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map", "edge": "corner" },
-    { "dir": "n",  "label": "Northern Reaches", "href": "map-gristmere-north.html", "type": "map" },
-    { "dir": "n",  "label": "Thistlemoor Forest", "href": "map-gristmere-north.html#location-3", "type": "forest" },
-    { "dir": "n",  "label": "Ore Trade Road", "href": "map-gristmere-north.html#location-7", "type": "road" },
-    { "dir": "n",  "label": "Ferrin Cambray Attack", "href": "map-gristmere-north.html#location-8", "type": "landmark" },
-    { "dir": "n",  "label": "The Bone Cairns", "href": "map-gristmere-north.html#location-5", "type": "ruin" },
-    { "dir": "n",  "label": "Briarhollow Knolls", "href": "map-gristmere-north.html#location-4", "type": "mountain" },
-    { "dir": "e",  "label": "Willip",             "href": "map-willip.html",          "type": "city" },
-    { "dir": "se",  "label": "Willip",             "href": "map-willip.html",          "type": "city" },
-    { "dir": "w",  "label": "Morrowick",           "href": "map-morrowick.html",   "type": "town" },
-    { "dir": "ne", "label": "De Bauvais Attack", "href": "map-gristmere-north.html#location-16", "type": "landmark" }
+    {
+      "dir": "nw",
+      "label": "Morrowick",
+      "href": "map-morrowick.html",
+      "type": "town",
+      "edge": "corner"
+    },
+    {
+      "dir": "nw",
+      "label": "Eastern Furyondy",
+      "href": "map-eastern-furyondy.html",
+      "type": "map",
+      "edge": "corner"
+    },
+    {
+      "dir": "n",
+      "label": "Northern Reaches",
+      "href": "map-gristmere-north.html",
+      "type": "map"
+    },
+    {
+      "dir": "n",
+      "label": "Thistlemoor Forest",
+      "href": "map-gristmere-north.html#location-3",
+      "type": "forest"
+    },
+    {
+      "dir": "n",
+      "label": "Ore Trade Road",
+      "href": "map-gristmere-north.html#location-7",
+      "type": "road"
+    },
+    {
+      "dir": "n",
+      "label": "Ferrin Cambray Attack",
+      "href": "map-gristmere-north.html#location-8",
+      "type": "landmark"
+    },
+    {
+      "dir": "n",
+      "label": "The Bone Cairns",
+      "href": "map-gristmere-north.html#location-5",
+      "type": "ruin"
+    },
+    {
+      "dir": "n",
+      "label": "Briarhollow Knolls",
+      "href": "map-gristmere-north.html#location-4",
+      "type": "mountain"
+    },
+    {
+      "dir": "e",
+      "label": "Willip",
+      "href": "map-willip.html",
+      "type": "city"
+    },
+    {
+      "dir": "se",
+      "label": "Willip",
+      "href": "map-willip.html",
+      "type": "city"
+    },
+    {
+      "dir": "w",
+      "label": "Morrowick",
+      "href": "map-morrowick.html",
+      "type": "town"
+    },
+    {
+      "dir": "ne",
+      "label": "De Bauvais Attack",
+      "href": "map-gristmere-north.html#location-16",
+      "type": "landmark"
+    }
   ],
   "locations": [
     {
@@ -138,8 +200,12 @@
         },
         {
           "src": "../scenes/part-7-7.jpg",
-          "caption": "The Wardens and Topher celebrate at the crowded Plowing Rooster"
-        }
+          "caption": "The Wardens and Topher celebrate the reopening of the Ore Trade at the crowded Plowing Rooster"
+        },
+        {
+          "src": "../scenes/part-7-18.jpg",
+          "caption": "Maud Finch hugs the very tall Dell as the Wardens celebrate exposing the Drowned Court"
+        }        
       ],
       "desc": "Gristmere's main inn, run by {{npc:Maud Finch}}. The Wardens were billeted here on the town's account for the duration of their investigation.",
       "known": [
@@ -150,19 +216,61 @@
         "{{npc:Kessel Duchamp}}, a travelling minstrel, was staying here and tipped [[Vesper]] toward a man who could move goods quietly.",
         "The Wardens celebrated here with [[Topher]] after the resolution of the gnoll threat."
       ],
-      "sections":[
-        { 
+      "sections": [
+        {
+          "label": "Hatching a Plan",
+          "icon": "star",
+          "text": [
+            "![Jacques discusses with the rescued Yusuf and the councilwoman Constance at the inn](../scenes/part-7-15.jpg) Prior to these events, a meeting at the {{4|Plowing Rooster}}, discussions with {{npc:Bailiff Luella|Luella}}, {{npc:Awarnach}}, {{npc:Constance Aubernon|Constance}} and the rescued council member {{npc:Yusuf Marchand|Yusuf}} occurred, and Yusuf taught [[Jacques]] a [prayer](../handouts.html#fishermans-prayer) that he has known since childhood.",
+            "Constance informs the Wardens that the suspected clones seem to keep to themselves recently, and had noted...",
+            "- All four are always in agreement",
+            "- {{npc:Mathilde Ferrars}} and {{npc:Albreda Quince}} usually hate each other, but now back each other up on the council",
+            "- Most remain quiet until called upon",
+            "- They seem forgetful of details from the past.  This includes council decisions and other town matters",
+            "- They drink a lot of water during the meeting.",
+            "{{npc:Yusuf Marchand|Yusuf}} recalls a prayer from childhood and teaches it to [[Jacques]] knowing that it may aid the Wardens to expose the **Drowned Court**."
+          ]
+        },
+        {
           "label": "After Exposing the Drowned Court",
           "icon": "star",
-          "text":[
+          "text": [
             "After the interrogations at the {{24|Council's meeting}}, the town said farewell to the Wardens with gifts.",
-            "The {{npc:Luella De Bethencourt|Bailiff Luella}} gave a mission to the Wardens: Get an important letter to the **Knights of the Hart** located somewhere in [Willip](map-willip.html).  "
+            "The {{npc:Luella De Bethencourt|Bailiff Luella}} gave a mission to the Wardens: Get an important letter to the **Knights of the Hart** located somewhere in [Willip](map-willip.html).",
+            "An [encoded message](../handouts.html#vole-message) found in Vole's office were amongst the items provided to the Wardens before they left for [Willip](map-willip.html)."
+          ]
+        },
+        {
+          "label": "Flan Prayer",
+          "icon": "book",
+          "text": [
+            "*Yusuf provided this prayer to [[Jacques]].*",
+            "**Flan**",
+            {
+              "block": "verse",
+              "lines": [
+                "Vael, kala vesh.",
+                "Sael es mir. Nir es mir.",
+                "Adren, a-ethran.",
+                "Fenn ki sael."
+              ]
+            },
+            "**Common**",
+            {
+              "block": "verse",
+              "lines": [
+                "Old Vael, hear our plea.",
+                "Clean is the water. Life is the water.",
+                "Adren, do not rise.",
+                "Run clean"
+              ]
+            }
           ]
         }
       ],
       "connections": [
         "{{5|Bailiff's Office}} — the Bailiff's account was paying for the Wardens' rooms.",
-        "{{16|To De Bauvais Farm}} — Idina De Bauvais was brought here to recover.",
+        "{{16|De Bauvais Farm}} — {{npc:Idina De Bauvais}} was attacked on her farm, and was brought to the Plowing Rooster to recover.",
         "{{22|The Prestigious Friend}} — Kessel Duchamp tipped Vesper here.",
         "[Chronicle VII — A Snowy Night in Gristmere](../chronicle-7.html#a-snowy-night-in-gristmere) — Topher, the ore traders, the minstrel, and the midnight excursion."
       ],
@@ -311,9 +419,23 @@
         "{{npc:Osmund Pike}} is the lead clerk. He was nervous and evasive when the Wardens questioned him, eventually admitting he had posted the levy notice at the {{15|Currin Farm}} on Vole's behalf.",
         "{{npc:Prentis Vole}} was supposedly based here — but was never found at his desk. {{npc:Osmund Pike|Pike}} was keeping *two sets of books*: the figures on the Weighing House table matched the drovers' logs exactly, while the version in Vole's office showed lower weights.",
         "[[Topher]] discovered {{npc:Mathilde Ferrars}} caged in a **flooded chamber** beneath the building, along with four glass-lidded sarcophagi holding half-formed bodies.",
-        "The Wardens fought {{npc:Prentis Vole}} in the flooded chamber below, where *his body unraveled into something monstrous*. He is part of the Drowned Court.",
-        "The {{npc:Luella|Bailiff Luella}} and {{npc:Awarnach}} were summoned on the bequest of [[Frances]].  The Bailiff was suprised to find *\"half of the council\"* in the chamber.",
-        "A plan was hatched to interrogate the cloned members of the town council {{24|at the council meeting}} the next day."
+        "The Wardens fought {{npc:Prentis Vole}} in the flooded chamber below, where *his body unraveled into something monstrous*. He is part of the Drowned Court."
+
+      ],
+      "sections": [
+        {
+          "label": "Fight against Prentis Vole",
+          "icon": "fire_cutout",
+          "text":
+            [
+              "![Prentis Vole - transformed](../npc/prentis-vole.jpg)",
+              "![Prentis Vole escapes down the culvert](../scenes/part-7-11.jpg) The party takes a hammering against Vole and his **Deep One** minions, and Vole sees an opportunity to escape down the culvert.  [[Frances]] tried to chase him down, but a **Deep One** harpooned him away.",
+              "![Aether casts Fireball](../scenes/part-7-12.jpg) During the fight, Aether drops down the ladder and casts fireball.  This severely injures the **Deep Ones**, but papers and a wood podium that {{npc:Prentis Vole}} had been using burned in the process",
+              "![Frances instructs the guards to get help](../scenes/part-7-13.jpg) The {{npc:Luella|Bailiff Luella}} and {{npc:Awarnach}} were summoned on the bequest of [[Frances]].",
+              "![Aether and Luella examine the clone](../scenes/part-7-14.jpg) The Bailiff was suprised to find *\"half of the council\"* in the chamber, including clones of herself and Awarnach.  [[Aether]] tries testing the different clones, but yielded no way to distinguish them from their blood",
+              "A plan was hatched to interrogate the cloned members of the town council {{24|at the council meeting}} the next day."
+            ] 
+        } 
       ],
       "history": [
         "The Weighing House has long served as the neutral point between Gristmere's competing ore trading firms. The Crown's decision to post a Collector here shifted the balance of power in the town significantly.",
@@ -577,20 +699,19 @@
         "A Crown levy notice was tacked to the farm's front gate by {{npc:Osmund Pike}} on {{npc:Prentis Vole|Vole's}} behalf — assessing tax on the destroyed property. {{npc:Robert Currin}} asked the Wardens to take it up with Vole.",
         "Skarn's attack was an *escalation beyond his orders* — the gnolls had been told to disrupt the ore trade, not burn farms. {{npc:Huntmaster Vrak|Vrak}} confirmed this."
       ],
-      "sections":
-      [
+      "sections": [
         {
           "label": "Return from Briarhollow Knolls",
           "icon": "mountain",
-          "text" : [
+          "text": [
             "Later, when the Wardens were returning from the {{briarhollow-knolls|Briarhollow Knolls}}, a Crown levy notice was tacked to the farm's front gate by {{npc:Osmund Pike}} on {{npc:Prentis Vole|Vole's}} behalf — assessing tax on the destroyed property.",
             "![Notice of Assessment attached to the gate of the Currin Farm](../handouts/currin-notice.png) {{npc:Robert Currin|Robert}} was ready to confront Vole himself, but the Wardens told him we would investigate."
-              ]
+          ]
         },
         {
           "label": "After exposing the Drowned Court",
           "icon": "farm",
-          "text" : [
+          "text": [
             "[[Dell]] paid a visit to the farm before leaving town, and to help the struggling farm, he cast a spell which would provide a bountiful harvest for the Currins."
           ]
         }
@@ -903,55 +1024,72 @@
         "A plan was hatched to interrogate the **Drowned Court** as four of the council members were suspected as being clones, as per the observations at the {{6|Weighing House}} during one of the nights in town.",
         "![Clones seen in pods underneath the Weighing House](../scenes/part-7-9.jpg)"
       ],
-      
+      "images": [
+        {
+          "src": "../scenes/part-7-16.jpg",
+          "caption": "The Gristmere town council, where Jacques is preparing to enchant the water",
+          "anchor": "top"
+        },
+        {
+          "src": "../scenes/part-7-17.jpg",
+          "caption": "Vesper looks on as the cloned members of the council burst into water",
+          "anchor": "left"
+        }
+
+      ],
       "sections": [
         {
           "label": "Events",
           "icon": "star",
-          "text": [ 
-            "The council member Yusuf gave [[Jacques]] a prayer that he has known since childhood.",
+          "text": [
+            "![Jacques discusses with the rescued Yusuf and the councilwoman Constance at the inn](../scenes/part-7-15.jpg) Prior to these events, a meeting at the {{4|Plowing Rooster}}, discussions with {{npc:Bailiff Luella|Luella}}, {{npc:Constance Aubernon|Constance}} and the rescued council member {{npc:Yusuf Marchand|Yusuf}} occurred, and Yusuf taught [[Jacques]] a [prayer](../handouts.html#fishermans-prayer) that he has known since childhood.",
             "- The prayer was used to enchant the water given to the members of the court.",
             "During the council meeting, [[Vesper]] noted the quick intake of water by the suspected four on the council (who didn't seem to talk much and voted in unison), and alerted {{npc:Awarnach}} to halt refilling the water.",
             "The suspected members of the **Drowned Court** started having ill effects from the enchantment, and began to have skin and flesh peel away, with three of them bursting.  The clone of Yusuf remained (Aether quickly gave them water from their waterskin so he can be questioned).",
             "- This is similar to what happened with {{npc:Courtney Cambray}} and {{npc:Lucie Krieger}} in Morrowick.",
             "The duplicate Yusuf seemed to not realize they were a clone, but had some memories that the real Yusuf had.  He did explain that {{npc:Prentis Vole}} did force the four of them to vote on a specific property ordernance recently."
-          ] 
+          ]
         },
         {
-        "label": "Flan Prayer",
-        "icon": "book",
-        "text": [
-          "*Yusuf provided this prayer to [[Jacques]].*",
-          "**Flan**",
-
-        { "block": "verse", "lines": [
-            "Vael, kala vesh.",
-            "Sael es mir. Nir es mir.",
-            "Adren, a-ethran.",
-            "Fenn ki sael."
-            ] },
-        "**Common**",
-            { "block": "verse", "lines": [
-            "Old Vael, hear our plea.",
-            "Clean is the water. Life is the water.",
-            "Adren, do not rise.",
-            "Run clean" 
-        ] }
-      ] },
-      {
-        "label": "Council Members",
-        "icon": "guild",
-        "text": [
-          "- **Yusuf Marchand** - Reps the Fisheries *(Cloned)*",
-          "- **Albreda Quince** - Merchant Guild *(Cloned)*",
-          "- **Mathilde Ferrars** - Merchant Guild *(Cloned)*",
-          "- **Hamo Furrowby** - Farmer *(Cloned)*",
-          "- **Constance Aubernon** - Speaker of the Council",
-          "- **Gilbert Mortain** - Millers",
-          "- **Odelina Hartwell** - Craft Trades"
-        ]
-      }
-    
+          "label": "Flan Prayer",
+          "icon": "book",
+          "text": [
+            "*Yusuf provided this prayer to [[Jacques]].*",
+            "**Flan**",
+            {
+              "block": "verse",
+              "lines": [
+                "Vael, kala vesh.",
+                "Sael es mir. Nir es mir.",
+                "Adren, a-ethran.",
+                "Fenn ki sael."
+              ]
+            },
+            "**Common**",
+            {
+              "block": "verse",
+              "lines": [
+                "Old Vael, hear our plea.",
+                "Clean is the water. Life is the water.",
+                "Adren, do not rise.",
+                "Run clean"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Council Members",
+          "icon": "guild",
+          "text": [
+            "- {{npc:Yusuf Marchand}} - Reps the Fisheries *(Cloned)*",
+            "- {{npc:Albreda Quince}} - Merchant Guild *(Cloned)*",
+            "- {{npc:Mathilde Ferrars}} - Merchant Guild *(Cloned)*",
+            "- {{npc:Hamo Furrowby}} - Farmer *(Cloned)*",
+            "- {{npc:Constance Aubernon}} - Speaker of the Council",
+            "- {{npc:Gilbert Mortain}} - Millers",
+            "- {{npc:Odelina Hartwell}} - Craft Trades"
+          ]
+        }
       ],
       "connections": [
         "[The Road to Gristmere](map-morrowick.html#location-17) - Describes events where {{npc:Courtney Cambray}} and {{npc:Lucie Krieger}} were intercepted by the Wardens who similarly burst into water like the cloned council members did.",
@@ -961,10 +1099,15 @@
       ],
       "npcs": [
         {
-          "name": "Yusuf Marchand", "role": "Council Member (Fisherman)", "note": "Human Male - Member of the council who was rescued under the {{6|Weighing House}}.  Provided the prayer to [[Jacques]].  The **clone** of Yusuf was interrogated here with Yusuf in distraught of what he has seen."
+          "name": "Yusuf Marchand",
+          "role": "Council Member (Fisherman)",
+          "note": "Human Male - Member of the council who was rescued under the {{6|Weighing House}}.  Provided the prayer to [[Jacques]].  The **clone** of Yusuf was interrogated here with Yusuf in distraught of what he has seen."
         }
+      ],
+      "slug": "the-councils-house",
+      "slug_aliases": [
+        "councils-house"
       ]
-
     }
   ]
 }

@@ -3,8 +3,18 @@
     "anchor_debug": true
   },
   "neighbors": [
-    { "dir": "n",  "label": "The Northern Marches", "href": "map-northern-marches.html", "type": "map" },
-    { "dir": "e",  "label": "Willip",               "href": "map-willip.html",           "type": "city" }
+    {
+      "dir": "n",
+      "label": "The Northern Marches",
+      "href": "map-northern-marches.html",
+      "type": "map"
+    },
+    {
+      "dir": "e",
+      "label": "Willip",
+      "href": "map-willip.html",
+      "type": "city"
+    }
   ],
   "locations": [
     {
@@ -13,13 +23,19 @@
       "type": "landmark",
       "pinned": "top",
       "no_scroll": true,
-      "desc": "The heartland of the Wardens' travels — from the Vallorca River valley in the center, east to Willip and the Nyr Dyv, west to the Stormcrag Hills and the Wolfsrun Forest. Stoneford, Brackenford, Morrowick, Gristmere and Willip are all in this region, connected by the road along the Vallorca."
+      "desc": "The heartland of the Wardens' travels — from the Vallorca River valley in the center, east to Willip and the Nyr Dyv, west to the Stormcrag Hills and the Wolfsrun Forest. Stoneford, Brackenford, Morrowick, Gristmere and Willip are all in this region, connected by the road along the Vallorca.",
+      "slug": "eastern-furyondy-region"
     },
     {
       "id": 2,
       "name": "Stoneford",
       "type": "village",
-      "coords": [ 1164, 630, 1346, 765],
+      "coords": [
+        1164,
+        630,
+        1346,
+        765
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "desc": "A small farming village along the Vallorca River — home to the Wardens.",
@@ -33,13 +49,19 @@
           "src": "../locations/riverside.jpg",
           "caption": "The Vallorca at Stoneford"
         }
-      ]
+      ],
+      "slug": "stoneford"
     },
     {
       "id": 3,
       "name": "Brackenford",
       "type": "village",
-      "coords": [ 734, 686, 975, 795],
+      "coords": [
+        734,
+        686,
+        975,
+        795
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "desc": "A village west of Stoneford on the Vallorca. The Wardens last found it emptied of its people.",
@@ -49,13 +71,19 @@
           "src": "../locations/brackenford.jpg",
           "caption": "Brackenford"
         }
-      ]
+      ],
+      "slug": "brackenford"
     },
     {
       "id": 4,
       "name": "Morrowick",
       "type": "town",
-      "coords": [ 1555, 639, 1736, 805],
+      "coords": [
+        1555,
+        639,
+        1736,
+        805
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "desc": "A town on the Vallorca east of Stoneford with a thriving ore trade.",
@@ -65,13 +93,19 @@
           "src": "../locations/morrowick.jpg",
           "caption": "Morrowick on the Vallorca"
         }
-      ]
+      ],
+      "slug": "morrowick"
     },
     {
       "id": 5,
       "name": "Gristmere",
       "type": "town",
-      "coords": [ 1830, 839, 2022, 975],
+      "coords": [
+        1830,
+        839,
+        2022,
+        975
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "desc": "A walled town further east along the Vallorca, whose economy depends on ore from the Briarhollow Knolls.",
@@ -81,23 +115,35 @@
           "src": "../locations/gristmere.jpg",
           "caption": "Gristmere"
         }
-      ]
+      ],
+      "slug": "gristmere"
     },
     {
       "id": 6,
       "name": "Willip",
       "type": "city",
-      "coords": [ 2082, 948, 2455, 1265],
+      "coords": [
+        2082,
+        948,
+        2455,
+        1265
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "desc": "A city on the Nyr Dyv at the mouth of the Vallorca.",
-      "href": "map-willip.html"
+      "href": "map-willip.html",
+      "slug": "willip"
     },
     {
       "id": 7,
       "name": "Harrowstead",
       "type": "town",
-      "coords": [ 805, 950, 1014, 1078],
+      "coords": [
+        805,
+        950,
+        1014,
+        1078
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "desc": "A settlement due south of Brackenford, in the direction the [Brackenford](map-brackenford.html) villagers were taken after {{npc:Isolde|Isolde's}} [ceremony](map-brackenford.html#location-5).  The handler for {{npc:vrath|Vrath's}} Seekers of {{god:Iuz}} cell, {{npc:halveth|Brother Halveth}}, is known to be hiding here.",
@@ -123,24 +169,36 @@
           "caption": "This map was collected from the Seekers at the Crypt of 100 Kings",
           "anchor": "bottom-left"
         }
-      ]
+      ],
+      "slug": "harrowstead"
     },
     {
       "id": 8,
       "name": "Kelbrook",
       "type": "town",
-      "coords": [ 1339, 905, 1492, 999],
+      "coords": [
+        1339,
+        905,
+        1492,
+        999
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "known": [
         "The grain convoy was to pass through Kelbrook after Stoneford."
-      ]
+      ],
+      "slug": "kelbrook"
     },
     {
       "id": 9,
       "name": "Thistlemoor Forest",
       "type": "forest",
-      "coords": [ 1924, 650, 2189, 827],
+      "coords": [
+        1924,
+        650,
+        2189,
+        827
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "known": [
@@ -152,26 +210,38 @@
           "src": "../locations/thistlemoor.jpg",
           "caption": "The remains of the Gristmere Mercenary Camp in the Thistlemoor Forest"
         }
-      ]
+      ],
+      "slug": "thistlemoor-forest"
     },
     {
       "id": 10,
       "name": "Briarhollow Knolls",
       "type": "mountain",
-      "coords": [ 1662, 409, 2086, 517],
+      "coords": [
+        1662,
+        409,
+        2086,
+        517
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "known": [
         "Gristmere's economy depends heavily on ore from the Briarhollow Knolls.",
         "Vrak and his gnoll pack had lived unnoticed here for years before being pressed back into service by agents of Iuz.",
         "Rowan Roger-Reviers of Briarhollow Ore Traders paid the Wardens 80 gold for reopening the wagon trail."
-      ]
+      ],
+      "slug": "briarhollow-knolls"
     },
     {
       "id": 11,
       "name": "Crypt of 100 Kings",
       "type": "ruin",
-      "coords": [ 1556, 823, 1734, 933],
+      "coords": [
+        1556,
+        823,
+        1734,
+        933
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "known": [
@@ -184,98 +254,140 @@
           "src": "../locations/crypt.jpg",
           "caption": "The Crypt of 100 Kings"
         }
-      ]
+      ],
+      "slug": "crypt-of-100-kings"
     },
     {
       "id": 12,
       "name": "Temple of the Silent Gods",
-      "type": "temple"
+      "type": "temple",
+      "slug": "temple-of-the-silent-gods"
     },
     {
       "id": 13,
       "name": "Sepulcher of St. Erris",
-      "type": "temple"
+      "type": "temple",
+      "slug": "sepulcher-of-st-erris"
     },
     {
       "id": 14,
       "name": "Vinters Rest",
-      "type": "inn"
+      "type": "inn",
+      "slug": "vinters-rest"
     },
     {
       "id": 15,
       "name": "Tinmere",
       "type": "town",
-      "coords": [ 2213, 769, 2395, 906],
+      "coords": [
+        2213,
+        769,
+        2395,
+        906
+      ],
       "hotspot": "legend",
-      "no_scroll": true
+      "no_scroll": true,
+      "slug": "tinmere"
     },
     {
       "id": 16,
       "name": "Wailing Copse",
-      "type": "forest"
+      "type": "forest",
+      "slug": "wailing-copse"
     },
     {
       "id": 17,
       "name": "Ironroot Grove",
-      "type": "forest"
+      "type": "forest",
+      "slug": "ironroot-grove"
     },
     {
       "id": 18,
       "name": "Greyfen Bluffs",
-      "type": "mountain"
+      "type": "mountain",
+      "slug": "greyfen-bluffs"
     },
     {
       "id": 19,
       "name": "The Bone Cairns",
       "type": "ruin",
-      "coords": [ 1831, 521, 1990, 603],
+      "coords": [
+        1831,
+        521,
+        1990,
+        603
+      ],
       "hotspot": "legend",
-      "no_scroll": true
+      "no_scroll": true,
+      "slug": "the-bone-cairns",
+      "slug_aliases": [
+        "bone-cairns"
+      ]
     },
     {
       "id": 20,
       "name": "House of Seven Doors",
-      "type": "ruin"
+      "type": "ruin",
+      "slug": "house-of-seven-doors"
     },
     {
       "id": 21,
       "name": "Weeping Monastery",
-      "type": "temple"
+      "type": "temple",
+      "slug": "weeping-monastery"
     },
     {
       "id": 22,
       "name": "Blackbriar Stand",
-      "type": "forest"
+      "type": "forest",
+      "slug": "blackbriar-stand"
     },
     {
       "id": 23,
       "name": "Ravenshire",
-      "type": "town"
+      "type": "town",
+      "slug": "ravenshire"
     },
     {
       "id": 24,
       "name": "The Warlord's Ossuary",
-      "type": "ruin"
+      "type": "ruin",
+      "slug": "the-warlords-ossuary",
+      "slug_aliases": [
+        "warlords-ossuary"
+      ]
     },
     {
       "id": 25,
       "name": "Hanging Pillars of St. Aethein",
-      "type": "landmark"
+      "type": "landmark",
+      "slug": "hanging-pillars-of-st-aethein"
     },
     {
       "id": 26,
       "name": "Iron Fang Watch",
       "type": "castle",
-      "coords": [ 957, 592, 1109, 676],
+      "coords": [
+        957,
+        592,
+        1109,
+        676
+      ],
       "hotspot": "legend",
       "no_scroll": true,
-      "desc": "The ruin of an old Flannish watchtower in the center of the Brackenveil Forest, near the Trade Road. Bandits loyal to the Black Rider used it as a forward camp."
+      "desc": "The ruin of an old Flannish watchtower in the center of the Brackenveil Forest, near the Trade Road. Bandits loyal to the Black Rider used it as a forward camp.",
+      "slug": "iron-fang-watch"
     },
     {
       "id": 27,
       "name": "Brackenveil Forest",
       "type": "forest",
-      "coords": [ 881, 364, 1181, 579],
+      "coords": [
+        881,
+        364,
+        1181,
+        579
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "known": [
@@ -286,108 +398,132 @@
           "src": "../locations/brackenveil.jpg",
           "caption": "The Brakenveil Forest"
         }
-      ]
+      ],
+      "slug": "brackenveil-forest"
     },
     {
       "id": 28,
       "name": "Lycmere",
-      "type": "town"
+      "type": "town",
+      "slug": "lycmere"
     },
     {
       "id": 29,
       "name": "Fairhallow",
-      "type": "town"
+      "type": "town",
+      "slug": "fairhallow"
     },
     {
       "id": 30,
       "name": "Oakenshire",
-      "type": "town"
+      "type": "town",
+      "slug": "oakenshire"
     },
     {
       "id": 31,
       "name": "Barleyholt",
-      "type": "town"
+      "type": "town",
+      "slug": "barleyholt"
     },
     {
       "id": 32,
       "name": "Dunnmere",
-      "type": "town"
+      "type": "town",
+      "slug": "dunnmere"
     },
     {
       "id": 33,
       "name": "Dunford Hallow",
-      "type": "town"
+      "type": "town",
+      "slug": "dunford-hallow"
     },
     {
       "id": 34,
       "name": "Ashenhall",
-      "type": "town"
+      "type": "town",
+      "slug": "ashenhall"
     },
     {
       "id": 35,
       "name": "Fenwatch",
-      "type": "town"
+      "type": "town",
+      "slug": "fenwatch"
     },
     {
       "id": 36,
       "name": "Gloamhallow",
-      "type": "ruin"
+      "type": "ruin",
+      "slug": "gloamhallow"
     },
     {
       "id": 37,
       "name": "Sunken Chapel of the Veil",
-      "type": "temple"
+      "type": "temple",
+      "slug": "sunken-chapel-of-the-veil"
     },
     {
       "id": 38,
       "name": "Oakshadow Vale",
-      "type": "landmark"
+      "type": "landmark",
+      "slug": "oakshadow-vale"
     },
     {
       "id": 39,
       "name": "Stormcrag Hills",
-      "type": "mountain"
+      "type": "mountain",
+      "slug": "stormcrag-hills"
     },
     {
       "id": 40,
       "name": "Stonetread Heights",
-      "type": "mountain"
+      "type": "mountain",
+      "slug": "stonetread-heights"
     },
     {
       "id": 41,
       "name": "Dreadwood Thickets",
-      "type": "forest"
+      "type": "forest",
+      "slug": "dreadwood-thickets"
     },
     {
       "id": 42,
       "name": "Wolfsrun Forest",
-      "type": "forest"
+      "type": "forest",
+      "slug": "wolfsrun-forest"
     },
     {
       "id": 43,
       "name": "Embercrest Hills",
-      "type": "mountain"
+      "type": "mountain",
+      "slug": "embercrest-hills"
     },
     {
       "id": 44,
       "name": "Greenwood Verge",
-      "type": "forest"
+      "type": "forest",
+      "slug": "greenwood-verge"
     },
     {
       "id": 45,
       "name": "The Barrow Fens",
-      "type": "landmark"
+      "type": "landmark",
+      "slug": "the-barrow-fens",
+      "slug_aliases": [
+        "barrow-fens"
+      ]
     },
     {
       "id": 46,
       "name": "Hollowmere Wilds",
-      "type": "forest"
+      "type": "forest",
+      "slug": "hollowmere-wilds"
     },
     {
       "id": 47,
       "name": "Vallorca River",
       "type": "water",
-      "desc": "The Vallorca River flows east from the highlands through Brackenford, Stoneford, Morrowick, and Gristmere before turning south toward Willip and the Nyr Dyv."
+      "desc": "The Vallorca River flows east from the highlands through Brackenford, Stoneford, Morrowick, and Gristmere before turning south toward Willip and the Nyr Dyv.",
+      "slug": "vallorca-river"
     }
   ]
 }

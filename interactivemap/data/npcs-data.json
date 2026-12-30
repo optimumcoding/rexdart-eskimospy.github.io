@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T03:05:56Z",
+  "generated": "2026-12-30T21:40:30Z",
   "npcs": [
     {
       "id": "jasper",
@@ -486,7 +486,7 @@
       "section": "gristmere",
       "href": "../npcs.html#luella-de-bethencourt",
       "portrait": "../npc/luella-de-bethencourt.jpg",
-      "bio": "Bailiff of Gristmere, who deputized the Wardens to look into the missing wagon drivers.",
+      "bio": "Bailiff of Gristmere, who deputized the Wardens to look into the missing wagon drivers. She gave the Wardens an attestation letter and asked them to carry her sealed report to the Knights of the Hart in Willip.",
       "last": "In Gristmere",
       "aliases": [
         "Bailiff Luella De Bethencourt",
@@ -502,7 +502,7 @@
       "section": "gristmere",
       "href": "../npcs.html#awarnach-de-bethencourt",
       "portrait": "../npc/awarnach-de-bethencourt.jpg",
-      "bio": "A quiet uniformed man who was with the Bailiff of Gristmere.",
+      "bio": "A quiet uniformed man who was with the Bailiff of Gristmere. He leads the gathering of evidence against Vole, and gave the Wardens a guide-line and an encrypted message.",
       "last": "In Gristmere",
       "aliases": [
         "Awarnach De Bethencourt",
@@ -516,8 +516,8 @@
       "section": "gristmere",
       "href": "../npcs.html#maud-finch",
       "portrait": "../npc/maud-finch.jpg",
-      "bio": "Innkeeper of the Plowing Rooster.",
-      "last": "In Gristmere",
+      "bio": "Innkeeper of the Plowing Rooster. She sent the Wardens off with a food hamper, healing potions and a long hug for Dell.",
+      "last": "At the Plowing Rooster",
       "aliases": [
         "Maud Finch"
       ],
@@ -555,8 +555,8 @@
       "section": "gristmere",
       "href": "../npcs.html#osmund-pike",
       "portrait": "../npc/osmund-pike.jpg",
-      "bio": "A nervous halfling, lead clerk of the Weighing House. His work has been commandeered by Prentis Vole, the Crown Tax Collector. He behaves like a man who's trying to hide what he's afraid of. He admitted posting the levy notice at the Currin Farm on Vole's behalf.",
-      "last": "In Gristmere",
+      "bio": "A nervous halfling, lead clerk of the Weighing House. His work has been commandeered by Prentis Vole, the Crown Tax Collector. He behaves like a man who's trying to hide what he's afraid of. He admitted posting the levy notice at the Currin Farm on Vole's behalf. He told the town council that Vole ordered him to keep two sets of books.",
+      "last": "In jail in Gristmere",
       "aliases": [
         "Osmund Pike"
       ],
@@ -653,8 +653,8 @@
           "caption": "Portrait of Prentis Vole in his true form"
         }
       ],
-      "bio": "The Crown's Collector of Revenues for the Barony of Willip, posted to Gristmere. The Wardens found him in a flooded chamber beneath the Weighing House, where his body unraveled into something monstrous. He is part of the Drowned Court.",
-      "last": "Wounded, and fighting the Wardens beneath the Weighing House",
+      "bio": "The Crown's Collector of Revenues for the Barony of Willip, posted to Gristmere. The Wardens found him in a flooded chamber beneath the Weighing House, where his body unraveled into something monstrous. He is part of the Drowned Court. He fled the fight through a flooded culvert. He had put impostors on the Gristmere town council.",
+      "last": "Fled; whereabouts unknown",
       "aliases": [
         "Prentis Vole"
       ],
@@ -679,7 +679,7 @@
       "section": "gristmere",
       "href": "../npcs.html#rowan-roger-reviers",
       "portrait": "../npc/rowan-roger-reviers.jpg",
-      "bio": "Halfling proprietor of the Briarhollow Ore Traders. He rewarded the Wardens with 80 gold for reopening the wagon trail.",
+      "bio": "Halfling proprietor of the Briarhollow Ore Traders. He rewarded the Wardens with 80 gold for reopening the wagon trail. At their farewell he gave them 100 gold more and a set of miners’ Goggles of Night.",
       "last": "In Gristmere",
       "aliases": [
         "Rowan Roger-Reviers"
@@ -692,7 +692,7 @@
       "section": "gristmere",
       "href": "../npcs.html#edward-de-civille",
       "portrait": "../npc/edward-de-civille.jpg",
-      "bio": "Of the Bull Ores Company, a rival of Rowan's. He gave the Wardens 30 gold and invited them to visit his shop.",
+      "bio": "Of the Bull Ores Company, a rival of Rowan's. He gave the Wardens 30 gold and invited them to visit his shop. At their farewell he added 60 gold, a Carter’s Pass and six carters’ cloaks.",
       "last": "In Gristmere",
       "aliases": [
         "Edward De Civille"
@@ -718,7 +718,7 @@
       "section": "gristmere",
       "href": "../npcs.html#hendrick-thibault",
       "portrait": "../npc/hendrick-thibault.jpg",
-      "bio": "A fence and rogue who runs The Prestigious Friend, a general store. He sells information by the question.",
+      "bio": "A fence and rogue who runs The Prestigious Friend, a general store. He sells information by the question. Vesper left him a note: “You were right about Vole.”",
       "last": "At his shop",
       "aliases": [
         "Hendrick Thibault"
@@ -731,12 +731,90 @@
       "section": "gristmere",
       "href": "../npcs.html#mathilde-ferrars",
       "portrait": "../npc/mathilde-ferrars.jpg",
-      "bio": "A merchant who holds the Frugal Association guild's seat on the Town Council. Topher found her caged beneath the Weighing House.",
-      "last": "A captive beneath the Weighing House",
+      "bio": "A merchant who holds the Frugal Association guild's seat on the Town Council. Topher found her caged beneath the Weighing House. Her impostor was the first to burst before the town council.",
+      "last": "Back on the town council",
       "aliases": [
         "Mathilde Ferrars"
       ],
       "kind": ""
+    },
+    {
+      "id": "yusuf-marchand",
+      "name": "Yusuf Marchand",
+      "section": "gristmere",
+      "href": "../npcs.html#yusuf-marchand",
+      "portrait": "../npc/yusuf-marchand.jpg",
+      "kind": "",
+      "bio": "A human fisherman with more than one fishery along the Vallorca. The Wardens found him caged beneath the Weighing House, his wits dulled by something that had been given to him. He represents the Fisheries on the town council, and taught Brother Jacques an old fisherman’s prayer that exposed the impostors. He gave the Wardens a Cap of Water Breathing.",
+      "last": "Retiring, in Gristmere",
+      "aliases": [
+        "Yusuf Marchand"
+      ]
+    },
+    {
+      "id": "albreda-quince",
+      "name": "Albreda Quince",
+      "section": "gristmere",
+      "href": "../npcs.html#albreda-quince",
+      "portrait": "../npc/albreda-quince.jpg",
+      "kind": "",
+      "bio": "A halfling merchant involved in the Interest Alliance, and a rival of Mathilde Ferrars. She represents the Interest Alliance merchant guild on the town council. She was one of the four prisoners held beneath the Weighing House. Her impostor was exposed before the town council, where it split apart into water.",
+      "last": "Back on the town council",
+      "aliases": [
+        "Albreda Quince"
+      ]
+    },
+    {
+      "id": "hamo-furrowhy",
+      "name": "Hamo Furrowby",
+      "section": "gristmere",
+      "href": "../npcs.html#hamo-furrowhy",
+      "portrait": "../npc/hamo-furrowby.jpg",
+      "kind": "",
+      "bio": "A halfling farmer and a neighbor of the Currins, who represents the farmers on the town council. He too was held prisoner beneath the Weighing House, dazed and struggling to remember. His impostor was exposed before the town council, where it split apart into water.",
+      "last": "Back on the town council",
+      "aliases": [
+        "Hamo Furrowby"
+      ]
+    },
+    {
+      "id": "constance-aubernon",
+      "name": "Constance Aubernon",
+      "section": "gristmere",
+      "href": "../npcs.html#constance-aubernon",
+      "portrait": "../npc/constance-aubernon.jpg",
+      "kind": "",
+      "bio": "Speaker of the Gristmere town council, and one of the councilors Vole did not imprison. She worked with the Bailiff and the Wardens to unmask the impostors at the council meeting, and did not flinch when the first one burst.",
+      "last": "In Gristmere",
+      "aliases": [
+        "Constance Aubernon"
+      ]
+    },
+    {
+      "id": "gilbert-mortain",
+      "name": "Gilbert Mortain",
+      "section": "gristmere",
+      "href": "../npcs.html#gilbert-mortain",
+      "portrait": "../npc/gilbert-mortain.jpg",
+      "kind": "",
+      "bio": "Represents the millers on the Gristmere town council. He is not known to have been replaced, and was badly shaken when the impostors were exposed.",
+      "last": "Serving on the town council",
+      "aliases": [
+        "Gilbert Mortain"
+      ]
+    },
+    {
+      "id": "odelina-hartwell",
+      "name": "Odelina Hartwell",
+      "section": "gristmere",
+      "href": "../npcs.html#odelina-hartwell",
+      "portrait": "../npc/odelina-hartwell.jpg",
+      "kind": "",
+      "bio": "Represents the craft and trade guild on the Gristmere town council. Not known to have been replaced, and badly shaken when the impostors were exposed.",
+      "last": "Serving on the town council",
+      "aliases": [
+        "Odelina Hartwell"
+      ]
     },
     {
       "id": "aldus-vance",

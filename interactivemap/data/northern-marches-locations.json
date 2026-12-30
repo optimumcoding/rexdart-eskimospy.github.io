@@ -3,11 +3,39 @@
     "anchor_debug": true
   },
   "neighbors": [
-    { "dir": "w",  "label": "Eastern Furyondy",      "href": "map-eastern-furyondy.html",  "type": "map" },
-    { "dir": "s", "label": "Willip",                 "href": "map-willip.html",            "type": "city" },
-    { "dir": "n",  "label": "The Horned Lands", "action": "open-location", "locationId": "54", "type": "landmark" },
-    { "dir": "ne",  "label": "Shield Lands", "action": "open-location", "locationId": 5, "type": "landmark" },
-    { "dir": "ne",  "label": "White Plume Mountains", "action": "open-location", "locationId": 59, "type": "mountain" }
+    {
+      "dir": "w",
+      "label": "Eastern Furyondy",
+      "href": "map-eastern-furyondy.html",
+      "type": "map"
+    },
+    {
+      "dir": "s",
+      "label": "Willip",
+      "href": "map-willip.html",
+      "type": "city"
+    },
+    {
+      "dir": "n",
+      "label": "The Horned Lands",
+      "action": "open-location",
+      "locationId": "54",
+      "type": "landmark"
+    },
+    {
+      "dir": "ne",
+      "label": "Shield Lands",
+      "action": "open-location",
+      "locationId": 5,
+      "type": "landmark"
+    },
+    {
+      "dir": "ne",
+      "label": "White Plume Mountains",
+      "action": "open-location",
+      "locationId": 59,
+      "type": "mountain"
+    }
   ],
   "locations": [
     {
@@ -15,16 +43,30 @@
       "id": 1,
       "name": "The Northern Marches",
       "type": "landmark",
-      "coords": [ 758, 849, 1244, 980 ],
+      "coords": [
+        758,
+        849,
+        1244,
+        980
+      ],
       "hotspot": "legend",
       "no_scroll": true,
-      "desc": "The northern frontier of the Kingdom of Furyondy, stretching from Gorsend east to the {{48|Nyr Dyv}}. Critwall stands as the last great Furyondian stronghold before the occupied Shield Lands. The road north from Willip passes through Gorsend and climbs toward Critwall Bridge, where the River Veng marks a border that shifts with the fortunes of war."
+      "desc": "The northern frontier of the Kingdom of Furyondy, stretching from Gorsend east to the {{48|Nyr Dyv}}. Critwall stands as the last great Furyondian stronghold before the occupied Shield Lands. The road north from Willip passes through Gorsend and climbs toward Critwall Bridge, where the River Veng marks a border that shifts with the fortunes of war.",
+      "slug": "the-northern-marches",
+      "slug_aliases": [
+        "northern-marches"
+      ]
     },
     {
       "id": 2,
       "name": "Critwall",
       "type": "castle",
-      "coords": [ 711, 338, 838, 428 ],
+      "coords": [
+        711,
+        338,
+        838,
+        428
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "desc": "The great walled city at the Critwall Bridge over the River Veng — the principal crossing between Furyondy and the Shield Lands.",
@@ -37,13 +79,19 @@
       ],
       "connections": [
         "{{3|Critwall Bridge}} - Site of the Battle of Critwall Bridge during the Greyhawk Wars."
-      ]
+      ],
+      "slug": "critwall"
     },
     {
       "id": 3,
       "name": "Critwall Bridge",
       "type": "bridge_water",
-      "coords": [ 696, 284, 857, 333 ],
+      "coords": [
+        696,
+        284,
+        857,
+        333
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "desc": "The bridge over the River Veng at {{2|Critwall}} — once the principal crossing between Furyondy and the {{5|Shield Lands}}.",
@@ -70,14 +118,20 @@
           "role": "The Wardens",
           "note": "At the Battle of Critwall Bridge, he sang to rally the troops of Furyondy.  Dell will never forget his song."
         }
-      ]
+      ],
+      "slug": "critwall-bridge"
     },
     {
       "id": 4,
       "name": "Gorsend",
       "type": "castle",
       "desc": "The principal town and capital of the Viscounty of the March. Viscount Luther Derwent rules it, and the Knights of the Hart keep a presence here. Walls, watchtowers and a large garrison make it a key stronghold against Iuz.",
-      "coords": [159, 556, 295, 636],
+      "coords": [
+        159,
+        556,
+        295,
+        636
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "known": [
@@ -91,13 +145,19 @@
           "role": "Crown Agent",
           "note": "Crown Agent that the party met at the grain convoy in Stoneford.  However he is secretly an agent of the **Iron Circle**, working with the {{npc:Black Rider}}."
         }
-      ]
+      ],
+      "slug": "gorsend"
     },
     {
       "id": 5,
       "name": "Shield Lands",
       "type": "landmark",
-      "coords": [ 1027, 85, 1281, 144 ],
+      "coords": [
+        1027,
+        85,
+        1281,
+        144
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "desc": "The Shield Lands — a confederation of nobles along the {{48|Nyr Dyv}}, long defended by knightly orders — were overrun by {{god:iuz|Iuz}} in the Greyhawk Wars. The Knights of Holy Shielding under Lady Katarina of Walworth have won back parts, including {{2|Critwall}}, but much remains in enemy hands. Many of its people live as refugees.",
@@ -114,212 +174,261 @@
           "note": "Dell grew up in the Shield Lands, but during the Greyhawk Wars, Dell and his mother fled from the Army of Iuz, escaping his homeland with other refugees across the {{3|Critwall Bridge}}."
         }
       ],
-      "connections" : [
+      "connections": [
         "{{59|White Plume Mountains}} - This mountain range resides further north-east.",
         "{{2|Critwall}} - The great walled city of Critwall resides southwest of the Shield Lands.",
         "{{3|Critwall Bridge}} - Site of the Battle of Critwall Bridge during the Greyhawk Wars."
-      ]
+      ],
+      "slug": "shield-lands"
     },
     {
       "id": 56,
       "name": "Admundfort",
       "type": "castle",
-      "coords": [ 1298, 598, 1431, 735 ],
+      "coords": [
+        1298,
+        598,
+        1431,
+        735
+      ],
       "hotspot": "legend",
       "no_scroll": true,
-      "desc": "An island fortress in the {{48|Nyr Dyv}}, held by {{god:iuz|Iuz}}."
+      "desc": "An island fortress in the {{48|Nyr Dyv}}, held by {{god:iuz|Iuz}}.",
+      "slug": "admundfort"
     },
     {
       "id": 6,
       "name": "Wellborne Castle",
-      "type": "castle"
+      "type": "castle",
+      "slug": "wellborne-castle"
     },
     {
       "id": 7,
       "name": "Westkeep",
-      "type": "castle"
+      "type": "castle",
+      "slug": "westkeep"
     },
     {
       "id": 8,
       "name": "Veng Beacon",
-      "type": "landmark"
+      "type": "landmark",
+      "slug": "veng-beacon"
     },
     {
       "id": 9,
       "name": "Veng Hythe",
-      "type": "town"
+      "type": "town",
+      "slug": "veng-hythe"
     },
     {
       "id": 10,
       "name": "Kestrel Tor",
-      "type": "mountain"
+      "type": "mountain",
+      "slug": "kestrel-tor"
     },
     {
       "id": 11,
       "name": "Herechel",
-      "type": "town"
+      "type": "town",
+      "slug": "herechel"
     },
     {
       "id": 12,
       "name": "Veng Ferry Station",
-      "type": "harbor"
+      "type": "harbor",
+      "slug": "veng-ferry-station"
     },
     {
       "id": 13,
       "name": "Shieldwatch Hold",
-      "type": "castle"
+      "type": "castle",
+      "slug": "shieldwatch-hold"
     },
     {
       "id": 14,
       "name": "Thornwick Cross",
-      "type": "town"
+      "type": "town",
+      "slug": "thornwick-cross"
     },
     {
       "id": 15,
       "name": "Gullhaven",
-      "type": "town"
+      "type": "town",
+      "slug": "gullhaven"
     },
     {
       "id": 16,
       "name": "Hopesend",
-      "type": "town"
+      "type": "town",
+      "slug": "hopesend"
     },
     {
       "id": 17,
       "name": "Gensal",
-      "type": "town"
+      "type": "town",
+      "slug": "gensal"
     },
     {
       "id": 18,
       "name": "Lardon",
-      "type": "town"
+      "type": "town",
+      "slug": "lardon"
     },
     {
       "id": 19,
       "name": "Burnt Orchard",
-      "type": "ruin"
+      "type": "ruin",
+      "slug": "burnt-orchard"
     },
     {
       "id": 20,
       "name": "Southkeep",
-      "type": "castle"
+      "type": "castle",
+      "slug": "southkeep"
     },
     {
       "id": 21,
       "name": "Axeport",
       "type": "ruin",
-      "desc": "A razed port on the eastern {{48|Nyr Dyv}} shore."
+      "desc": "A razed port on the eastern {{48|Nyr Dyv}} shore.",
+      "slug": "axeport"
     },
     {
       "id": 22,
       "name": "Scragholme Isle",
-      "type": "landmark"
+      "type": "landmark",
+      "slug": "scragholme-isle"
     },
     {
       "id": 23,
       "name": "Ravenshire",
-      "type": "town"
+      "type": "town",
+      "slug": "ravenshire"
     },
     {
       "id": 24,
       "name": "Saltwick",
-      "type": "town"
+      "type": "town",
+      "slug": "saltwick"
     },
     {
       "id": 25,
       "name": "Stoneleigh",
-      "type": "town"
+      "type": "town",
+      "slug": "stoneleigh"
     },
     {
       "id": 26,
       "name": "Harlowe",
-      "type": "town"
+      "type": "town",
+      "slug": "harlowe"
     },
     {
       "id": 27,
       "name": "Oakhelm Priory",
-      "type": "temple"
+      "type": "temple",
+      "slug": "oakhelm-priory"
     },
     {
       "id": 28,
       "name": "Fort Aldric",
-      "type": "castle"
+      "type": "castle",
+      "slug": "fort-aldric"
     },
     {
       "id": 29,
       "name": "Pellmoor",
-      "type": "town"
+      "type": "town",
+      "slug": "pellmoor"
     },
     {
       "id": 30,
       "name": "Aldermoot",
-      "type": "town"
+      "type": "town",
+      "slug": "aldermoot"
     },
     {
       "id": 31,
       "name": "Millbarrow",
-      "type": "town"
+      "type": "town",
+      "slug": "millbarrow"
     },
     {
       "id": 32,
       "name": "Wheatmoor",
-      "type": "town"
+      "type": "town",
+      "slug": "wheatmoor"
     },
     {
       "id": 33,
       "name": "Cinderford",
-      "type": "town"
+      "type": "town",
+      "slug": "cinderford"
     },
     {
       "id": 34,
       "name": "Hoarstone Ring",
-      "type": "ruin"
+      "type": "ruin",
+      "slug": "hoarstone-ring"
     },
     {
       "id": 35,
       "name": "Weeping Monastery",
-      "type": "temple"
+      "type": "temple",
+      "slug": "weeping-monastery"
     },
     {
       "id": 36,
       "name": "Blackbriar Stand",
-      "type": "forest"
+      "type": "forest",
+      "slug": "blackbriar-stand"
     },
     {
       "id": 37,
       "name": "Wavecut Shrine",
-      "type": "temple"
+      "type": "temple",
+      "slug": "wavecut-shrine"
     },
     {
       "id": 38,
       "name": "Vinters Rest",
-      "type": "inn"
+      "type": "inn",
+      "slug": "vinters-rest"
     },
     {
       "id": 39,
       "name": "Warlord's Ossuary",
-      "type": "ruin"
+      "type": "ruin",
+      "slug": "warlords-ossuary"
     },
     {
       "id": 40,
       "name": "Oakshadow Vale",
-      "type": "landmark"
+      "type": "landmark",
+      "slug": "oakshadow-vale"
     },
     {
       "id": 41,
       "name": "Fairhallow",
-      "type": "town"
+      "type": "town",
+      "slug": "fairhallow"
     },
     {
       "id": 42,
       "name": "Oakenshire",
-      "type": "town"
+      "type": "town",
+      "slug": "oakenshire"
     },
     {
       "id": 43,
       "name": "Stoneford",
       "type": "village",
-      "coords": [ 292, 850, 368, 890 ],
+      "coords": [
+        292,
+        850,
+        368,
+        890
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "desc": "A small farming village along the Vallorca River — home to the Wardens.",
@@ -336,13 +445,19 @@
       ],
       "connections": [
         "[Map of Stoneford](map-stoneford.html)"
-      ]
+      ],
+      "slug": "stoneford"
     },
     {
       "id": 44,
       "name": "Morrowick",
       "type": "town",
-      "coords": [ 394, 826, 480, 861 ],
+      "coords": [
+        394,
+        826,
+        480,
+        861
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "desc": "A town on the Vallorca with a thriving ore trade.",
@@ -355,13 +470,19 @@
       ],
       "connections": [
         "[Map of Morrowick](map-morrowick.html)"
-      ]
+      ],
+      "slug": "morrowick"
     },
     {
       "id": 45,
       "name": "Gristmere",
       "type": "town",
-      "coords": [ 471, 898, 543, 931 ],
+      "coords": [
+        471,
+        898,
+        543,
+        931
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "desc": "A walled town on the Vallorca whose economy depends on ore from the Briarhollow Knolls.",
@@ -374,26 +495,38 @@
       ],
       "connections": [
         "[Map of Gristmere](map-gristmere.html)"
-      ]
+      ],
+      "slug": "gristmere"
     },
     {
       "id": 46,
       "name": "Willip",
       "type": "city",
-      "coords": [ 460, 933, 566, 1029 ],
+      "coords": [
+        460,
+        933,
+        566,
+        1029
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "desc": "A city on the {{48|Nyr Dyv}} at the mouth of the Vallorca.",
       "href": "map-willip.html",
       "connections": [
         "[Map of Willip](map-willip.html)"
-      ]
+      ],
+      "slug": "willip"
     },
     {
       "id": 47,
       "name": "Brackenford",
       "type": "village",
-      "coords": [ 180, 838, 264, 879 ],
+      "coords": [
+        180,
+        838,
+        264,
+        879
+      ],
       "no_scroll": true,
       "hotspot": "legend",
       "desc": "A village west of Stoneford on the Vallorca.",
@@ -403,47 +536,63 @@
           "caption": "Brackenford"
         }
       ],
-      "href": "map-brackenford.html"
+      "href": "map-brackenford.html",
+      "slug": "brackenford"
     },
     {
       "id": 48,
       "name": "Nyr Dyv",
       "type": "water",
-      "coords": [ 911, 672, 1235, 717 ],
+      "coords": [
+        911,
+        672,
+        1235,
+        717
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "pinned": "bottom",
       "desc": "The Lake of Unknown Depths — the great inland sea at the heart of the Flanaess. The Vallorca River empties into it at Willip. Admundfort, held by Iuz, rises from its waters.",
       "connections": [
         "{{46|Willip}} - The Vallorca River's mouth cuts right through this city."
-      ]
+      ],
+      "slug": "nyr-dyv"
     },
     {
       "id": 49,
       "name": "Veng River",
       "type": "water",
-      "pinned": "bottom"
+      "pinned": "bottom",
+      "slug": "veng-river"
     },
     {
       "id": 50,
       "name": "Stonetread Heights",
-      "type": "mountain"
+      "type": "mountain",
+      "slug": "stonetread-heights"
     },
     {
       "id": 51,
       "name": "Dreadwood Thickets",
-      "type": "forest"
+      "type": "forest",
+      "slug": "dreadwood-thickets"
     },
     {
       "id": 52,
       "name": "Stormcrag Hills",
-      "type": "mountain"
+      "type": "mountain",
+      "slug": "stormcrag-hills"
     },
     {
       "id": 53,
       "name": "Briarhollow Knolls",
       "type": "mountain",
-      "coords": [ 417, 769, 527, 803 ],
+      "coords": [
+        417,
+        769,
+        527,
+        803
+      ],
       "no_scroll": true,
       "hotspot": "legend",
       "desc": "Ore-bearing knolls north of Morrowick and Gristmere.",
@@ -454,18 +603,25 @@
       ],
       "connections": [
         "[Map of Gristmere North Region](map-gristmere-north.html)"
-      ]
+      ],
+      "slug": "briarhollow-knolls"
     },
     {
       "id": 54,
       "name": "Horned Lands",
-      "type": "landmark"
+      "type": "landmark",
+      "slug": "horned-lands"
     },
     {
       "id": 55,
       "name": "Thistlemoor Forest",
       "type": "forest",
-      "coords": [ 482, 835, 595, 879 ],
+      "coords": [
+        482,
+        835,
+        595,
+        879
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "known": [
@@ -480,13 +636,19 @@
           "src": "../locations/thistlemoor.jpg",
           "caption": "The remains of the Gristmere Mercenary Camp in the Thistlemoor Forest."
         }
-      ]
+      ],
+      "slug": "thistlemoor-forest"
     },
     {
       "id": 57,
       "name": "Crypt of 100 Kings",
       "type": "ruin",
-      "coords": [ 387, 875, 467, 916 ],
+      "coords": [
+        387,
+        875,
+        467,
+        916
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "desc": "The resting place of Flan kings, south of Morrowick.",
@@ -500,13 +662,19 @@
           "src": "../locations/crypt.jpg",
           "caption": "The Crypt of 100 Kings"
         }
-      ]
+      ],
+      "slug": "crypt-of-100-kings"
     },
     {
       "id": 58,
       "name": "Brackenveil Forest",
       "type": "forest",
-      "coords": [ 220, 774, 317, 810 ],
+      "coords": [
+        220,
+        774,
+        317,
+        810
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "known": [
@@ -517,7 +685,8 @@
           "src": "../locations/brackenveil.jpg",
           "caption": "The Brakenveil Forest."
         }
-      ]
+      ],
+      "slug": "brackenveil-forest"
     },
     {
       "id": 59,
@@ -525,49 +694,82 @@
       "type": "mountain",
       "known": [
         "Further north-east, well into the {{5|Shield Lands}}, is the White Plume Mountains. [[Dell]] hopes to visit there one day."
-      ]
+      ],
+      "slug": "white-plume-mountains"
     },
     {
-       "id": 60,
-       "name": "Tinmere",
-       "type": "town",
-       "desc": "A town north-east of Willip.",
-      "coords": [ 531, 880, 611, 903 ],
+      "id": 60,
+      "name": "Tinmere",
+      "type": "town",
+      "desc": "A town north-east of Willip.",
+      "coords": [
+        531,
+        880,
+        611,
+        903
+      ],
       "hotspot": "legend",
-      "no_scroll": true
+      "no_scroll": true,
+      "slug": "tinmere"
     },
     {
       "id": 61,
       "name": "Iron Fang Watch",
       "type": "castle",
-      "coords": [ 266, 830, 324, 856 ],
+      "coords": [
+        266,
+        830,
+        324,
+        856
+      ],
       "no_scroll": true,
       "hotspot": "legend",
-      "desc": "The ruin of an old Flannish watchtower in the center of the Brackenveil Forest, near the Trade Road. Bandits loyal to the {{npc:Black Rider}} used it as a forward camp."
+      "desc": "The ruin of an old Flannish watchtower in the center of the Brackenveil Forest, near the Trade Road. Bandits loyal to the {{npc:Black Rider}} used it as a forward camp.",
+      "slug": "iron-fang-watch"
     },
     {
       "id": 62,
       "name": "Vallorca River",
       "type": "water",
-      "coords": [290, 804, 415, 844],
+      "coords": [
+        290,
+        804,
+        415,
+        844
+      ],
       "hotspot": "legend",
       "no_scroll": true,
-      "pinned": "bottom"
+      "pinned": "bottom",
+      "slug": "vallorca-river"
     },
     {
       "id": 63,
       "name": "The Bone Cairns",
       "type": "ruin",
-      "coords": [ 489, 803, 583, 829 ],
+      "coords": [
+        489,
+        803,
+        583,
+        829
+      ],
       "no_scroll": true,
-      "hotspot": "legend",      
-      "desc": "A cluster of ancient stone cairns in the Briarhollow Knolls, visible on the survey between the mining claims and the Thistlemoor Forest. Their origin is not recorded in Gristmere's histories."
+      "hotspot": "legend",
+      "desc": "A cluster of ancient stone cairns in the Briarhollow Knolls, visible on the survey between the mining claims and the Thistlemoor Forest. Their origin is not recorded in Gristmere's histories.",
+      "slug": "the-bone-cairns",
+      "slug_aliases": [
+        "bone-cairns"
+      ]
     },
     {
       "id": 64,
       "name": "Harrowstead",
       "type": "town",
-      "coords": [ 191, 945, 269, 965],
+      "coords": [
+        191,
+        945,
+        269,
+        965
+      ],
       "hotspot": "legend",
       "no_scroll": true,
       "desc": "A settlement due south of Brackenford, in the direction the [Brackenford](map-brackenford.html) villagers were taken after {{npc:Isolde|Isolde's}} [ceremony](map-brackenford.html#location-5).  The handler for {{npc:vrath|Vrath's}} Seekers of {{god:Iuz}} cell, {{npc:halveth|Brother Halveth}}, is known to be hiding here.",
@@ -593,7 +795,8 @@
           "caption": "This map was collected from the Seekers at the Crypt of 100 Kings",
           "anchor": "bottom-left"
         }
-      ]
+      ],
+      "slug": "harrowstead"
     }
   ]
 }

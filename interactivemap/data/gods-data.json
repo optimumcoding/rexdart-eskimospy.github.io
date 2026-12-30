@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T19:13:21Z",
+  "generated": "2026-12-30T22:25:47Z",
   "gods": {
     "beory": {
       "name": "Beory, Heart of Oerth",
@@ -10,7 +10,8 @@
       "aliases": [
         "Beory",
         "Beory, Heart of Oerth"
-      ]
+      ],
+      "type": "god"
     },
     "berei": {
       "name": "Berei of the Hearth",
@@ -21,7 +22,8 @@
       "aliases": [
         "Berei",
         "Berei of the Hearth"
-      ]
+      ],
+      "type": "god"
     },
     "boccob": {
       "name": "Boccob the Uncaring, Archmage of the Gods",
@@ -32,7 +34,8 @@
       "aliases": [
         "Boccob the Uncaring",
         "Boccob the Uncaring, Archmage of the Gods"
-      ]
+      ],
+      "type": "god"
     },
     "celestian": {
       "name": "Celestian, the Far Wanderer",
@@ -43,7 +46,8 @@
       "aliases": [
         "Celestian",
         "Celestian, the Far Wanderer"
-      ]
+      ],
+      "type": "god"
     },
     "cuthbert": {
       "name": "Cuthbert of the Cudgel (St. Cuthbert)",
@@ -56,7 +60,8 @@
         "St. Cuthbert",
         "Cuthbert of the Cudgel (St. Cuthbert)",
         "Saint Cuthbert"
-      ]
+      ],
+      "type": "god"
     },
     "delleb": {
       "name": "Delleb, the Scholar",
@@ -67,7 +72,8 @@
       "aliases": [
         "Delleb",
         "Delleb, the Scholar"
-      ]
+      ],
+      "type": "god"
     },
     "ehlonna": {
       "name": "Ehlonna of the Forests",
@@ -78,7 +84,8 @@
       "aliases": [
         "Ehlonna",
         "Ehlonna of the Forests"
-      ]
+      ],
+      "type": "god"
     },
     "erythnul": {
       "name": "Erythnul, the Many",
@@ -89,7 +96,8 @@
       "aliases": [
         "Erythnul",
         "Erythnul, the Many"
-      ]
+      ],
+      "type": "god"
     },
     "fharlanghn": {
       "name": "Fharlanghn, the Dweller on the Horizon",
@@ -100,7 +108,8 @@
       "aliases": [
         "Fharlanghn",
         "Fharlanghn, the Dweller on the Horizon"
-      ]
+      ],
+      "type": "god"
     },
     "fortubo": {
       "name": "Fortubo, the Unbending Stone",
@@ -111,7 +120,8 @@
       "aliases": [
         "Fortubo",
         "Fortubo, the Unbending Stone"
-      ]
+      ],
+      "type": "god"
     },
     "heironeous": {
       "name": "Heironeous the Invincible",
@@ -122,7 +132,8 @@
       "aliases": [
         "Heironeous",
         "Heironeous the Invincible"
-      ]
+      ],
+      "type": "god"
     },
     "hextor": {
       "name": "Hextor, Scourge of Battle",
@@ -133,7 +144,8 @@
       "aliases": [
         "Hextor",
         "Hextor, Scourge of Battle"
-      ]
+      ],
+      "type": "god"
     },
     "incabulos": {
       "name": "Incabulos, the Pestilence",
@@ -144,7 +156,8 @@
       "aliases": [
         "Incabulos",
         "Incabulos, the Pestilence"
-      ]
+      ],
+      "type": "god"
     },
     "istus": {
       "name": "Istus, Weaver of Our Fate",
@@ -155,7 +168,8 @@
       "aliases": [
         "Istus",
         "Istus, Weaver of Our Fate"
-      ]
+      ],
+      "type": "god"
     },
     "iuz": {
       "name": "Iuz the Evil",
@@ -166,7 +180,8 @@
       "aliases": [
         "Iuz",
         "Iuz the Evil"
-      ]
+      ],
+      "type": "god"
     },
     "kord": {
       "name": "Kord, the Brawler",
@@ -177,7 +192,8 @@
       "aliases": [
         "Kord",
         "Kord, the Brawler"
-      ]
+      ],
+      "type": "god"
     },
     "kurell": {
       "name": "Kurell, the Vengeful Knave",
@@ -188,7 +204,8 @@
       "aliases": [
         "Kurell",
         "Kurell, the Vengeful Knave"
-      ]
+      ],
+      "type": "god"
     },
     "lendor": {
       "name": "Lendor, Master of Time",
@@ -199,7 +216,8 @@
       "aliases": [
         "Lendor",
         "Lendor, Master of Time"
-      ]
+      ],
+      "type": "god"
     },
     "lydia": {
       "name": "Lydia, the Song of Light",
@@ -210,7 +228,8 @@
       "aliases": [
         "Lydia",
         "Lydia, the Song of Light"
-      ]
+      ],
+      "type": "god"
     },
     "moradin": {
       "name": "Moradin, Soul Forger",
@@ -221,7 +240,8 @@
       "aliases": [
         "Moradin",
         "Moradin, Soul Forger"
-      ]
+      ],
+      "type": "god"
     },
     "nerull": {
       "name": "Nerull, the Reaper",
@@ -232,7 +252,8 @@
       "aliases": [
         "Nerull",
         "Nerull, the Reaper"
-      ]
+      ],
+      "type": "god"
     },
     "obad-hai": {
       "name": "Obad-Hai, the Shalm",
@@ -243,7 +264,8 @@
       "aliases": [
         "Obad-Hai",
         "Obad-Hai, the Shalm"
-      ]
+      ],
+      "type": "god"
     },
     "olidammara": {
       "name": "Olidammara, the Laughing Rogue",
@@ -254,7 +276,8 @@
       "aliases": [
         "Olidammara",
         "Olidammara, the Laughing Rogue"
-      ]
+      ],
+      "type": "god"
     },
     "pelor": {
       "name": "Pelor, the Radiant Sun",
@@ -265,7 +288,8 @@
       "aliases": [
         "Pelor",
         "Pelor, the Radiant Sun"
-      ]
+      ],
+      "type": "god"
     },
     "pholtus": {
       "name": "Pholtus of the Blinding Light",
@@ -276,7 +300,8 @@
       "aliases": [
         "Pholtus",
         "Pholtus of the Blinding Light"
-      ]
+      ],
+      "type": "god"
     },
     "procan": {
       "name": "Procan, Storm Lord",
@@ -287,7 +312,8 @@
       "aliases": [
         "Procan",
         "Procan, Storm Lord"
-      ]
+      ],
+      "type": "god"
     },
     "ralishaz": {
       "name": "Ralishaz, the Unlooked For",
@@ -298,7 +324,8 @@
       "aliases": [
         "Ralishaz",
         "Ralishaz, the Unlooked For"
-      ]
+      ],
+      "type": "god"
     },
     "rao": {
       "name": "Rao, the Mediator",
@@ -309,7 +336,8 @@
       "aliases": [
         "Rao",
         "Rao, the Mediator"
-      ]
+      ],
+      "type": "god"
     },
     "sehanine": {
       "name": "Sehanine Moonbow",
@@ -320,7 +348,8 @@
       "aliases": [
         "Sehanine Moonbow",
         "Sehanine"
-      ]
+      ],
+      "type": "god"
     },
     "stratis": {
       "name": "Stratis (Deceased)",
@@ -331,7 +360,8 @@
       "aliases": [
         "Stratis",
         "Stratis (Deceased)"
-      ]
+      ],
+      "type": "god"
     },
     "syrul": {
       "name": "Syrul Oathbreaker",
@@ -342,7 +372,8 @@
       "aliases": [
         "Syrul Oathbreaker",
         "Syrul"
-      ]
+      ],
+      "type": "god"
     },
     "tharizdun": {
       "name": "Tharizdun, the Eater of Worlds",
@@ -353,7 +384,8 @@
       "aliases": [
         "Tharizdun",
         "Tharizdun, the Eater of Worlds"
-      ]
+      ],
+      "type": "god"
     },
     "trithereon": {
       "name": "Trithereon, the Summoner",
@@ -364,7 +396,8 @@
       "aliases": [
         "Trithereon",
         "Trithereon, the Summoner"
-      ]
+      ],
+      "type": "god"
     },
     "ulaa": {
       "name": "Ulaa, the Bejeweled",
@@ -375,7 +408,8 @@
       "aliases": [
         "Ulaa",
         "Ulaa, the Bejeweled"
-      ]
+      ],
+      "type": "god"
     },
     "vecna": {
       "name": "Vecna, the Whispered One",
@@ -386,7 +420,8 @@
       "aliases": [
         "Vecna",
         "Vecna, the Whispered One"
-      ]
+      ],
+      "type": "god"
     },
     "wee-jas": {
       "name": "Wee Jas, the Witch",
@@ -397,7 +432,8 @@
       "aliases": [
         "Wee Jas",
         "Wee Jas, the Witch"
-      ]
+      ],
+      "type": "god"
     },
     "zodal": {
       "name": "Zodal, the Mercy Bringer",
@@ -408,7 +444,8 @@
       "aliases": [
         "Zodal",
         "Zodal, the Mercy Bringer"
-      ]
+      ],
+      "type": "god"
     },
     "raven-queen": {
       "name": "The Raven Queen",
@@ -419,7 +456,70 @@
       "aliases": [
         "Raven Queen",
         "The Raven Queen"
-      ]
+      ],
+      "type": "god"
+    },
+    "symbol-iuz-spiral": {
+      "id": "symbol-iuz-spiral",
+      "name": "The Spiral",
+      "domain": "A symbol of Iuz.",
+      "symbol": "../handouts/symbol-iuz-spiral.svg",
+      "href": "../handouts.html#symbol-iuz-spiral",
+      "aliases": [
+        "Spiral",
+        "The Spiral"
+      ],
+      "type": "symbol"
+    },
+    "symbol-iuz-skull": {
+      "id": "symbol-iuz-skull",
+      "name": "The Grinning Skull",
+      "domain": "A symbol of Iuz.",
+      "symbol": "../handouts/symbol-iuz-skull.svg",
+      "href": "../handouts.html#symbol-iuz-skull",
+      "aliases": [
+        "Grinning Skull",
+        "The Grinning Skull"
+      ],
+      "type": "symbol"
+    },
+    "symbol-closed-eye": {
+      "id": "symbol-closed-eye",
+      "name": "The Closed Eye",
+      "domain": "The mark of the Salt Whisperers, spies of the Drowned Court.",
+      "symbol": "../handouts/symbol-closed-eye.svg",
+      "href": "../handouts.html#symbol-closed-eye",
+      "aliases": [
+        "Closed Eye",
+        "The Closed Eye"
+      ],
+      "type": "symbol"
+    },
+    "symbol-half-opened-eye": {
+      "id": "symbol-half-opened-eye",
+      "name": "The Half-Opened Eye",
+      "domain": "Belongs to a group within the Drowned Court. Prentis Vole is a member.",
+      "symbol": "../handouts/symbol-half-opened-eye.svg",
+      "href": "../handouts.html#symbol-half-opened-eye",
+      "aliases": [
+        "Half-Opened Eye",
+        "The Half-Opened Eye"
+      ],
+      "type": "symbol"
+    },
+    "symbol-lightning-bolt-circle": {
+      "id": "symbol-lightning-bolt-circle",
+      "name": "The Crypt of 100 Kings Symbol",
+      "domain": "Found in the Crypt of 100 Kings.",
+      "symbol": "../handouts/symbol-crypt-of-100-kings.svg",
+      "href": "../handouts.html#symbol-lightning-bolt-circle",
+      "aliases": [
+        "Crypt of 100 Kings Symbol",
+        "The Crypt of 100 Kings Symbol",
+        "Lightning Bolt Circle",
+        "Lightning Bolt"
+      ],
+      "type": "symbol"
     }
   }
 }

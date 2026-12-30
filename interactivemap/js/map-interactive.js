@@ -61,6 +61,11 @@
     'The Still Eye': UNKNOWN_ENTITY_PORTRAIT,
   };
 
+    const SVG_DRAWER_EXPAND_ICON =
+    '<svg viewBox="0 0 16 16" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<polyline points="2,5 8,11 14,5"/>' +
+    '</svg>';
+
   // ---- Location type vocabulary -------------------------------------------
   // See DATA-FORMAT.md for full vocabulary list and info on how to expand
   //
@@ -943,6 +948,10 @@
     }
     const isNpc  = anchor.classList.contains('npc-ref');
     const isGod  = anchor.classList.contains('god-ref');
+    // Symbols (from handouts.html currently) share the god-ref markup but link to a "symbol-*" anchor 
+    // TODO: Determine another way to distinguish gods/symbols either from generating dataset or a class in the HTML (currently both gods and symbols use the same class structure in the upstream data)
+    // For now the id symbol-* will be used
+    const isSymbol = isGod && /#symbol-/.test(anchor.dataset.href || '');
     const domain = p.querySelector('.pc-popover-domain');
     if (!isGod && anchor.dataset.domain) {
       // legacy: domain used as sub before data-sub existed
@@ -958,7 +967,7 @@
     if (isGod) {
       img.alt = 'Symbol of ' + anchor.dataset.label;
     }
-    link.textContent = isNpc ? 'View NPC →' : (isGod ? 'View god →' : 'View character →');
+    link.textContent = isNpc ? 'View NPC →' : (isSymbol ? 'View symbol →' : (isGod ? 'View god →' : 'View character →'));
     p.classList.toggle('npc-popover', isNpc);
     p.classList.toggle('god-popover', isGod);
     p._pinned = false;
@@ -1435,7 +1444,7 @@
       btn.setAttribute('aria-expanded', String(!expanded));
       btn.setAttribute('aria-label', (expanded ? 'Show ' : 'Hide ') + (btn.closest('.drawer-section').querySelector('.drawer-label').textContent.trim()));
       body.hidden = expanded;
-      btn.style.transform = expanded ? '' : 'rotate(90deg)';
+      btn.style.transform = expanded ? '' : 'rotate(180deg)';
       return;
     }
 
@@ -1845,7 +1854,7 @@
     const collapseId = collapsed ? `sec-${Math.random().toString(36).slice(2,7)}` : '';
     const collapseAttr = collapsed ? ` data-collapse="${collapseId}"` : '';
     const toggleHtml = collapsed
-      ? `<button class="drawer-section-toggle" aria-expanded="false" aria-controls="${collapseId}" aria-label="Show ${esc(label)}">▶</button>` : '';  //BUG (Feature): Replace with SVG plus sign that transforms into a minus sign (two lines, one rotates to horizontal position on click, use zoom minus symbol SVG)
+      ? `<button class="drawer-section-toggle" aria-expanded="false" aria-controls="${collapseId}" aria-label="Show ${esc(label)}">${SVG_DRAWER_EXPAND_ICON}</button>` : '';
     const bodyWrapOpen  = collapsed ? `<div class="drawer-section-body" id="${collapseId}" hidden>` : '';
     const bodyWrapClose = collapsed ? `</div>` : '';
     return `${isFirst ? '' : '<hr class="drawer-divider">'}
@@ -1940,7 +1949,7 @@
       //   marginLeft + scaledX = vx  →  marginLeft = vx - scaledX
       // But we also clamp so the map doesn't leave the viewport.  
       let ml = vx - scaledX;
-      ml = Math.max(0, Math.min(vw - scaledW, ml));
+     // ml = Math.max(0, Math.min(vw - scaledW, ml));
       marginEl.style.marginLeft = ml + 'px';
       viewport.scrollLeft = 0;
     }
@@ -1950,7 +1959,7 @@
       marginEl.style.marginTop = '0';
     } else {
       let mt = vy - scaledY;
-      mt = Math.max(0, Math.min(vh - scaledH, mt));
+      //mt = Math.max(0, Math.min(vh - scaledH, mt));
       marginEl.style.marginTop = mt + 'px';
       viewport.scrollTop = 0;
     }
@@ -2282,7 +2291,31 @@
     const [x1, y1, x2, y2] = loc.coords;
     const cx = ((x1 + x2) / 2) * scale;
     const cy = ((y1 + y2) / 2) * scale;
-    panMapTo(cx, cy, viewport.clientWidth / 2, viewport.clientHeight / 2);
+    let drawerHeight=0;
+    let drawerWidth=0;
+
+    if (isMobile())
+    {
+      drawerHeight = drawer.computedStyleMap().get("height").toString().replace("px","");
+    }
+    else
+    {
+      console.log("grip: " + drawer.classList.contains("grip"))
+      if (drawer.classList.contains("grip") || drawer.computedStyleMap().get("position").toString() === "relative")
+      {
+                drawerWidth = 0; //drawer.computedStyleMap().get("width").toString().replace("px","");
+
+      }
+      else
+      {
+                drawerWidth = drawer.computedStyleMap().get("width").toString().replace("px","");
+
+      }
+    }
+
+    console.log("Width: " + drawerWidth + "  Height: " + drawerHeight);
+
+    panMapTo(cx, cy, (viewport.clientWidth - drawerWidth) / 2, (viewport.clientHeight - drawerHeight) / 2);
   }
 
   // ---- Load data ---------------------------------------------------------

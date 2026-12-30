@@ -31,6 +31,14 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 GODS_HTML = Path(__file__).parent.parent.parent / 'gods.html'
+SYMBOLS_HTML = Path(__file__).parent.parent.parent / 'handouts.html'
+
+# (html file, entry type) — the type is written to each entry's "type" field
+FILES = [ 
+    (GODS_HTML, 'god'),
+    (SYMBOLS_HTML, 'symbol')
+    ]
+
 OUT_JSON  = Path(__file__).parent.parent / 'data' / 'gods-data.json'
 
 # Prepositions/articles that separate the god's name from their epithet.
@@ -88,8 +96,10 @@ def auto_aliases(name):
     # No separator found — name is already its own short form
     return aliases  # e.g. "Sehanine Moonbow" → []
 
-def extract():
-    html = GODS_HTML.read_text(encoding='utf-8')
+def extract(files):
+    n = 0
+    generated = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    gods = {}
 
     # Load existing JSON to preserve manually added fields
     existing = {}
@@ -105,45 +115,57 @@ def extract():
     article_re = re.compile(
         r'<article[^>]+id="([^"]+)"[^>]*>'  # group 1: id slug
         r'.*?'
-        r'<h3>(.*?)</h3>'                    # group 2: name (may contain entities)
+        r'<img[^>]+src="([^"]+)"'            # group 2: image path relative to the html file
         r'.*?'
-        r'<p class="kind">(.*?)</p>',        # group 3: domain line
+        r'<h3>(.*?)</h3>'                    # group 3: name (may contain entities)
+        r'.*?'
+        r'<p(?: class="kind")?>(.*?)</p>',   # group 4: domain line (handouts.html has a plain <p>)
         re.DOTALL
     )
 
-    generated = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-    gods = {}
+    for file, entry_type in files:
+        # The folder name is the file's name without extension (e.g. "gods", "handouts").
+        # Used to populate the symbol and href fields.
+        folder = Path(file).stem
 
-    for m in article_re.finditer(html):
-        slug   = m.group(1).strip()
-        name   = re.sub(r'<[^>]+>', '', m.group(2)).strip()
-        domain = re.sub(r'<[^>]+>', '', m.group(3)).strip()
+        # Currently filename is the same as folder, but this could change in the future
+        filename = folder
+        
+        html = Path(file).read_text(encoding='utf-8')
 
-        # Base: start from existing entry to preserve manual fields
-        entry = dict(existing.get(slug, {}))
+        for m in article_re.finditer(html):
+            slug   = m.group(1).strip()
+            img    = m.group(2).strip()
+            name   = re.sub(r'<[^>]+>', '', m.group(3)).strip()
+            domain = re.sub(r'<[^>]+>', '', m.group(4)).strip()
 
-        # Script-owned fields — always overwrite from HTML source
-        entry['id']     = slug
-        entry['name']   = name
-        entry['domain'] = domain
-        entry['symbol'] = f'../gods/{slug}.svg'
-        entry['href']   = f'../gods.html#{slug}'
+            # Base: start from existing entry to preserve manual fields
+            entry = dict(existing.get(slug, {}))
 
-        # Build alias list: auto-derived short forms first, then full name,
-        # then manual extras, then any previously-existing aliases not covered.
-        # Short forms first makes the most natural alias the first in the list.
-        derived = auto_aliases(name)
-        script_aliases = (derived if derived else [name]) + ([name] if derived else []) + GOD_ALIASES_EXTRA.get(slug, [])
-        existing_aliases = existing.get(slug, {}).get('aliases', [])
-        seen = set()
-        merged = []
-        for a in script_aliases + existing_aliases:
-            if a not in seen:
-                merged.append(a)
-                seen.add(a)
-        entry['aliases'] = merged
+            # Script-owned fields — always overwrite from HTML source
+            entry['id']     = slug
+            entry['name']   = name
+            entry['domain'] = domain
+            entry['type']   = entry_type
+            # Use the actual image path from the HTML (slug may not match the filename)
+            entry['symbol'] = f'../{img}'
+            entry['href']   = f'../{filename}.html#{slug}'
 
-        gods[slug] = entry
+            # Build alias list: auto-derived short forms first, then full name,
+            # then manual extras, then any previously-existing aliases not covered.
+            # Short forms first makes the most natural alias the first in the list.
+            derived = auto_aliases(name)
+            script_aliases = (derived if derived else [name]) + ([name] if derived else []) + GOD_ALIASES_EXTRA.get(slug, [])
+            existing_aliases = existing.get(slug, {}).get('aliases', [])
+            seen = set()
+            merged = []
+            for append in script_aliases + existing_aliases:
+                if append not in seen:
+                    merged.append(append)
+                    seen.add(append)
+            entry['aliases'] = merged
+
+            gods[slug] = entry
 
     if not gods:
         print('ERROR: no god articles found — check that gods.html has id= attributes.',
@@ -164,4 +186,4 @@ def extract():
         print(f'  {slug}: {d["domain"]}  |  aliases: {aliases_str}')
 
 if __name__ == '__main__':
-    extract()
+    extract([(str(path), entry_type) for path, entry_type in FILES])
