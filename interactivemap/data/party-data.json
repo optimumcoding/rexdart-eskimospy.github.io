@@ -101,7 +101,7 @@
       "label": "Jasper Tygurai",
       "source": "npc",
       "img": "../npc/jasper-tygurai.jpg",
-      "kind": "",
+      "kind": "Human Bard",
       "meta": "",
       "href": "../npcs.html#jasper"
     }

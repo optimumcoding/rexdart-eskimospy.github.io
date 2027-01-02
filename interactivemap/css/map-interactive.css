@@ -570,6 +570,9 @@ html { touch-action: manipulation; }
   /* Allow h3 to shrink so the action buttons don't get pushed off */
   min-width: 0;
   overflow: hidden;
+  /* justify the text */
+  display:flex;
+  align-items: start;
 }
 /* In grip state: single-line with ellipsis — full name visible on hover via title attr */
 #map-drawer.grip .drawer-header h3 {

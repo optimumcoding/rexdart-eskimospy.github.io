@@ -211,17 +211,28 @@
       "known": [
         "{{npc:Maud Finch}} runs it. She was expecting the Wardens and had their rooms ready.",
         "[[Theron]] was staying here before the Wardens met him at the {{15|Currin Farm}} fire.",
-        "{{npc:Ferrin Cambray}}, sole survivor of the attack on the ore wagon posse, was recovering here when the Wardens arrived.",
-        "{{npc:Idina De Bauvais}} was brought here to recover. [[Jacques]] healed her wounds.",
         "{{npc:Kessel Duchamp}}, a travelling minstrel, was staying here and tipped [[Vesper]] toward a man who could move goods quietly.",
+        "A few survivors of attacks in the northern region are recooperating here.",
+        "~~~",
         "The Wardens celebrated here with [[Topher]] after the resolution of the gnoll threat."
       ],
       "sections": [
         {
+          "label": "Survivors of Attacks",
+          "text": [
+            "{{npc:Ferrin Cambray}}",
+            "- Sole survivor of the attack on the ore wagon posse, was recovering here when the Wardens arrived.",
+            "{{npc:Idina De Bauvais}}",
+            "- Attacked on their farm; brought to the *Rooster* to recover. [[Jacques]] healed her wounds."
+          ]
+        },
+        {
           "label": "Hatching a Plan",
           "icon": "star",
           "text": [
-            "![Jacques discusses with the rescued Yusuf and the councilwoman Constance at the inn](../scenes/part-7-15.jpg) Prior to these events, a meeting at the {{4|Plowing Rooster}}, discussions with {{npc:Bailiff Luella|Luella}}, {{npc:Awarnach}}, {{npc:Constance Aubernon|Constance}} and the rescued council member {{npc:Yusuf Marchand|Yusuf}} occurred, and Yusuf taught [[Jacques]] a [prayer](../handouts.html#fishermans-prayer) that he has known since childhood.",
+            "![Jacques discusses with the rescued Yusuf and the councilwoman Constance at the inn](../scenes/part-7-15.jpg)",
+            "The morning after fighing with {{npc:Prentis Vole}}, a meeting at the *Rooster* took place.  The Wardens discussed a plan with {{npc:Bailiff Luella|Luella}}, {{npc:Awarnach}}, {{npc:Constance Aubernon|Constance}} and the rescued council member {{npc:Yusuf Marchand|Yusuf}}.",
+            "Yusuf recalled a prayer and taught [[Jacques]] a [prayer](../handouts.html#fishermans-prayer) that he has known since childhood.",
             "Constance informs the Wardens that the suspected clones seem to keep to themselves recently, and had noted...",
             "- All four are always in agreement",
             "- {{npc:Mathilde Ferrars}} and {{npc:Albreda Quince}} usually hate each other, but now back each other up on the council",
@@ -242,7 +253,7 @@
         },
         {
           "label": "Flan Prayer",
-          "icon": "book",
+          "icon": "quote",
           "text": [
             "*Yusuf provided this prayer to [[Jacques]].*",
             "**Flan**",
@@ -426,15 +437,39 @@
         {
           "label": "Fight against Prentis Vole",
           "icon": "fire_cutout",
+      "images": [
+        {
+          "src": "../scenes/part-7-10.jpg",
+          "caption": "The unmasked Prentis Vole raises a wall of water against the Wardens"
+        },
+        {
+          "src": "../scenes/part-7-11.jpg",
+          "caption": "The party takes a hammering against Vole and his **Deep One** minions, and Vole sees an opportunity to escape down the culvert.  [[Frances]] tried to chase him down, but a **Deep One** harpooned him away."
+        },
+        {
+          "src": "../scenes/part-7-12.jpg",
+          "caption": "During the fight, Aether drops down the ladder and casts fireball.  This severely injures the **Deep Ones**, but papers and a wood podium that {{npc:Prentis Vole}} had been using burned in the process"
+        }
+      ],
           "text":
             [
+              "Prior to the fight, [[Topher]] changed into an invisible spider and went down into the flooded chamber and spotted {{npc:Prentis Vole}} as well as four prisoners.",
               "![Prentis Vole - transformed](../npc/prentis-vole.jpg)",
+              "[[Vesper]] tries to surprise Vole, but the Wardens are spotted and Vole and his **Deep One Guards** launch an attack.",
+              "[[Dell]] is severely wounded during the encounter, but is able to deal some *Armor of Agathys* damage.",
+              "[[Topher]] changes into a bear and drops on top of Vole, which leads to Vole being seriously wounded in the process.",
               "![Prentis Vole escapes down the culvert](../scenes/part-7-11.jpg) The party takes a hammering against Vole and his **Deep One** minions, and Vole sees an opportunity to escape down the culvert.  [[Frances]] tried to chase him down, but a **Deep One** harpooned him away.",
-              "![Aether casts Fireball](../scenes/part-7-12.jpg) During the fight, Aether drops down the ladder and casts fireball.  This severely injures the **Deep Ones**, but papers and a wood podium that {{npc:Prentis Vole}} had been using burned in the process",
+              "![Aether casts Fireball](../scenes/part-7-12.jpg) During the fight, [[Aether]] drops down the ladder and casts fireball.  This severely injures the **Deep Ones**, but papers and a wood podium that {{npc:Prentis Vole}} had been using burned in the process"
+            ] 
+        },
+        {
+          "label": "Aftermath",
+          "icon": "star",
+          "text": [
               "![Frances instructs the guards to get help](../scenes/part-7-13.jpg) The {{npc:Luella|Bailiff Luella}} and {{npc:Awarnach}} were summoned on the bequest of [[Frances]].",
               "![Aether and Luella examine the clone](../scenes/part-7-14.jpg) The Bailiff was suprised to find *\"half of the council\"* in the chamber, including clones of herself and Awarnach.  [[Aether]] tries testing the different clones, but yielded no way to distinguish them from their blood",
               "A plan was hatched to interrogate the cloned members of the town council {{24|at the council meeting}} the next day."
-            ] 
+          ]
         } 
       ],
       "history": [
@@ -450,7 +485,7 @@
         "[Weighing House Cart Tally](../handouts.html#tally) — the official weights record, lower than the drovers' logs.",
         "[Aldus Vance's Drover's Book](../handouts.html#drover) — the drover's logbook found at Vrak's Hollow that exposed the discrepancy.",
         "[The Collector's Private Ore Levy Account](../handouts.html#ore-levy) — Vole's private skimming ledger found in the building.",
-        "{{24|Council's House}} - A private home used to conduct official town business."
+        "{{24|Lord's Manor}} - A private home used to conduct official town business."
       ],
       "gm": {
         "notes": [
@@ -485,7 +520,7 @@
             }
           ],
           "portraitIndex": 0,
-          "note": "The Crown's Collector of Revenues for the Barony of Willip, posted to Gristmere. The Wardens found him in a flooded chamber beneath the Weighing House, where *his body unraveled into something monstrous*. He is part of the Drowned Court. Last known: wounded, and fighting the Wardens."
+          "note": "The Crown's Collector of Revenues for the Barony of Willip, posted to Gristmere. The Wardens found him in a flooded chamber beneath the Weighing House, where *his body unraveled into something monstrous*. He is part of the Drowned Court."
         }
       ],
       "slug": "the-weighing-house",
@@ -1017,12 +1052,16 @@
     },
     {
       "id": 24,
-      "name": "The Council's House",
+      "name": "Lord's Manor",
       "type": "residence",
-      "desc": "An opulent house usually used for dignataries, but it commonly functions as where the Council Members meet.",
+      "desc": "An opulent stone manor within a gated and walled courtyard.  While usually used for dignataries, it commonly functions as where the **Town Council** meet.",
       "known": [
         "A plan was hatched to interrogate the **Drowned Court** as four of the council members were suspected as being clones, as per the observations at the {{6|Weighing House}} during one of the nights in town.",
         "![Clones seen in pods underneath the Weighing House](../scenes/part-7-9.jpg)"
+      ],
+      "history": [
+        "This is the Lord's Manor, the home maintained for {{npc:Baron Tervish|Lord Tervish}} or his representatives to use when they visit Gristmere. Tervish has not visited Gristmere since well before the Greyhawk Wars.",
+        "In his absence, the town council uses the Lord's Manor for official assemblies."
       ],
       "images": [
         {
@@ -1052,7 +1091,7 @@
         },
         {
           "label": "Flan Prayer",
-          "icon": "book",
+          "icon": "quote",
           "text": [
             "*Yusuf provided this prayer to [[Jacques]].*",
             "**Flan**",
@@ -1106,7 +1145,9 @@
       ],
       "slug": "the-councils-house",
       "slug_aliases": [
-        "councils-house"
+        "councils-house",
+        "lords manor",
+        "lord's manor"
       ]
     }
   ]

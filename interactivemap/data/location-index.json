@@ -857,15 +857,19 @@
     },
     "the-councils-house": {
       "id": 24,
-      "name": "The Council's House"
+      "name": "Lord's Manor"
     },
     "24": {
       "slug": "the-councils-house",
-      "name": "The Council's House"
+      "name": "Lord's Manor"
     },
     "councils-house": {
       "id": 24,
-      "name": "The Council's House"
+      "name": "Lord's Manor"
+    },
+    "lords-manor": {
+      "id": 24,
+      "name": "Lord's Manor"
     }
   },
   "gristmere-north": {
